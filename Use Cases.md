@@ -111,7 +111,7 @@ Test Cases    |
 Item          | Description
 :-----------: | :----------------
 Title         | US2.1.1_SeeRequestStatus
-Primary Actor | Rider or Driver
+Primary Actor | User
 Goal          | Display status of request the user is involved in
 Trigger       | The user clicks the request from the request list
 Precondition  | The user has an opened request
@@ -125,26 +125,26 @@ Test Cases    |
 
 Item          | Description
 :-----------: | :----------------
-Title         | US3.1.1_UserProfile
+Title         | US3.1.1_ShowUserProfile
 Primary Actor | User
 Goal          | Have a profile with unique username and user contact info
-Trigger       |
-Precondition  |
-Postcondition |
-Exceptions    |
+Trigger       | The user clicks the view profile buttom
+Precondition  | The user would like to look at his profile
+Postcondition | On success the user may see his username and contact information
+Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Test Cases    |
 
 ### US 03.02.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US3.2.1_EditProfile
+Title         | US3.2.1_EditUserProfile
 Primary Actor | User
 Goal          | User can edit their contact info
-Trigger       |
-Precondition  |
-Postcondition |
-Exceptions    |
+Trigger       | The user clicks the edit button at the profile page
+Precondition  | The user would like to edit his contact information
+Postcondition | On success the user's contact information should be changed
+Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Test Cases    |
 
 ### US 03.03.01
@@ -154,10 +154,10 @@ Item          | Description
 Title         | US3.3.1_RetrieveContact
 Primary Actor | User
 Goal          | Enable user to retrieve contact info for a username when presented
-Trigger       |
-Precondition  |
-Postcondition |
-Exceptions    |
+Trigger       | The user clicks rider's or driver's name at some place, including [US2.1.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-020101), [US1.8.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010801), [US1.5.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010501)
+Precondition  | The user would like to check out others contact information
+Postcondition | On success, the user may see the contact information of coresponded user
+Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Test Cases    |
 
 ## Searching
