@@ -11,6 +11,4 @@ Welcome to the Unter wiki!
 
 * [Information Sources]()
 
-* Contribution Code
-    * [Style Guide](https://gist.github.com/ExiaSR/5b05dff2f002ef1ffa80c36a8ba59e9d)
-    * [PR]
+* [Contribution Code](https://github.com/CMPUT301F16T18/Unter/wiki/Contribution-Code)
