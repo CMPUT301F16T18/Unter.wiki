@@ -1,3 +1,5 @@
+## Requests
+
 ### US 01.01.01
 
 Item          | Description
@@ -5,8 +7,8 @@ Item          | Description
 Title         | US1.1.1_RequestRides
 Primary Actor | Rider
 Goal          | Request rides between two locations
-Trigger       | 
-Precondition  | 
+Trigger       |
+Precondition  |
 Postcondition |
 Exceptions    |
 Test Cases    |
@@ -18,8 +20,8 @@ Item          | Description
 Title         | US1.2.1_SeeCurrentRequests
 Primary Actor | Rider
 Goal          | See current requests that have open
-Trigger       | 
-Precondition  | 
+Trigger       |
+Precondition  |
 Postcondition |
 Exceptions    |
 Test Cases    |
@@ -31,8 +33,8 @@ Item          | Description
 Title         | US1.3.1_NotifyRiderRequestAccepted
 Primary Actor | Rider
 Goal          | Notify rider if request if accepted
-Trigger       | 
-Precondition  | 
+Trigger       |
+Precondition  |
 Postcondition |
 Exceptions    |
 Test Cases    |
@@ -44,8 +46,8 @@ Item          | Description
 Title         | US1.4.1_CancelRequests
 Primary Actor | Rider
 Goal          | Cancel requests
-Trigger       | 
-Precondition  | 
+Trigger       |
+Precondition  |
 Postcondition |
 Exceptions    |
 Test Cases    |
@@ -57,8 +59,267 @@ Item          | Description
 Title         | US1.5.1_ContactDriver
 Primary Actor | Rider
 Goal          | Phone or email the driver who accepted a request
-Trigger       | 
-Precondition  | 
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 01.06.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US1.6.1_EstimateFare
+Primary Actor | Rider
+Goal          | Get estimate of fare to offer driver
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 01.07.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US1.7.1_ConfirmRequest
+Primary Actor | Rider
+Goal          | Confirm completion of request and enable payment
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 01.08.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US1.8.1_ConfirmDriver
+Primary Actor | Rider
+Goal          | Confirm driver's acceptance; rider can choose if >1 driver accepts
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+## Status
+
+### US 02.01.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US2.1.1_Status
+Primary Actor | Rider or Driver
+Goal          | Display status of request the user is involved in
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+## User Profile
+
+### US 03.01.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US3.1.1_UserProfile
+Primary Actor | User
+Goal          | Have a profile with unique username and user contact info
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 03.02.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US3.2.1_EditProfile
+Primary Actor | User
+Goal          | User can edit their contact info
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 03.03.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US3.3.1_RetrieveContact
+Primary Actor | User
+Goal          | Enable user to retrieve contact info for a username when presented
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+## Searching
+
+### US 04.01.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US4.1.1_BrowseByLocation
+Primary Actor | Driver
+Goal          | Browse and search for requests by location
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 04.02.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US4.2.1_BrowseByKeyword
+Primary Actor | Driver
+Goal          | Browse and search for requests by keyword
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+## Accepting
+
+### US 05.01.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US5.1.1_AcceptRequest
+Primary Actor | Driver
+Goal          | Accept a request
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 05.02.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US5.2.1_ViewAccepted
+Primary Actor | Driver
+Goal          | View list of accepted requests with descriptions and locations
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 05.03.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US5.3.1_ViewRiderAcceptance
+Primary Actor | Driver
+Goal          | See if rider accepted driver's acceptance
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 05.04.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US1.5.1_NotifyDriverAccepted
+Primary Actor | Driver
+Goal          | Notify driver if ride offer was accepted
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+## Offline Behaviour
+
+### US 08.01.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US8.1.1_ViewAcceptedOffline
+Primary Actor | Driver
+Goal          | See previously accepted requests when offline
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 08.02.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US8.2.1_ViewRequestsOffline
+Primary Actor | Rider
+Goal          | View previously made requests when offline
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 08.03.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US8.3.1_RequestUponReconnect
+Primary Actor | Rider
+Goal          | Make requests while offline that will be sent once reconnected
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 08.04.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US8.4.1_AcceptRequestUponReconnect
+Primary Actor | Driver
+Goal          | Accept requests while offline that will be sent once reconnected
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+## Location
+
+### US 10.01.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US10.0.1_SpecifyStartEnd
+Primary Actor | Rider
+Goal          | Specify start and end locations on a map for a request
+Trigger       |
+Precondition  |
+Postcondition |
+Exceptions    |
+Test Cases    |
+
+### US 10.02.01
+
+Item          | Description
+:-----------: | :----------------
+Title         | US10.2.1_ViewStartEnd
+Primary Actor | Driver
+Goal          | View start and end locations on a map for a request
+Trigger       |
+Precondition  |
 Postcondition |
 Exceptions    |
 Test Cases    |
