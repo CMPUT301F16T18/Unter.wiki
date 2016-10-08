@@ -156,7 +156,7 @@ Primary Actor | User
 Goal          | Enable user to retrieve contact info for a username when presented
 Trigger       | The user clicks rider's or driver's name at some place, including [US2.1.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-020101), [US1.8.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010801), [US1.5.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010501)
 Precondition  | The user would like to check out others contact information
-Postcondition | On success, the user may see the contact information of coresponded user
+Postcondition | On success the user may see the contact information of coresponded user
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Test Cases    |
 
@@ -169,10 +169,10 @@ Item          | Description
 Title         | US4.1.1_BrowseByLocation
 Primary Actor | Driver
 Goal          | Browse and search for requests by location
-Trigger       |
-Precondition  |
-Postcondition |
-Exceptions    |
+Trigger       | The driver clicks the search by geo-location button
+Precondition  | The driver would like to browse and search for open requests by geo-location, and there is open request exist.
+Postcondition | On success the driver may see a list of matching requests
+Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Test Cases    |
 
 ### US 04.02.01
@@ -182,10 +182,10 @@ Item          | Description
 Title         | US4.2.1_BrowseByKeyword
 Primary Actor | Driver
 Goal          | Browse and search for requests by keyword
-Trigger       |
-Precondition  |
-Postcondition |
-Exceptions    |
+Trigger       | The driver clicks the search by keywoard button
+Precondition  | The driver would like browse and search for open requests by keywords, and there is open request exist
+Postcondition | On success the driver may see a list of matching requests
+Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Test Cases    |
 
 ## Accepting
