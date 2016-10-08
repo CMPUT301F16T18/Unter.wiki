@@ -110,7 +110,7 @@ Test Cases    |
 
 Item          | Description
 :-----------: | :----------------
-Title         | US2.1.1_Status
+Title         | US2.1.1_SeeRequestStatus
 Primary Actor | Rider or Driver
 Goal          | Display status of request the user is involved in
 Trigger       | The user clicks the request from the request list

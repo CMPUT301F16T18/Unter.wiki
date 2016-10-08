@@ -1,10 +1,10 @@
 Welcome to the Unter wiki!
 
 * [Requirements Specification]()
-    - [Use Cases]()
-* [User Interface and Storyboard]()
+    - [Use Cases](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases
+* [User Interface and Storyboard](https://github.com/CMPUT301F16T18/Unter/wiki/UI-and-Storyboard)
 
-* [Release Planning]()
+* [Release Planning](https://github.com/CMPUT301F16T18/Unter/wiki/Realease-Planning)
 
 * [Glossary]()
 
