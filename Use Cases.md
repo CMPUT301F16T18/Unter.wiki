@@ -1,3 +1,37 @@
+# Table of Contents
+1. Requests
+  1.  [US1.1.1: Request Rides](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010101)
+  2. [US1.2.1: See Current Requests](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010201)
+  3. [US1.3.1: Notify Rider Request Accepted](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010301)
+  4. [US1.4.1: Cancel Requests](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010401)
+  5. [US1.5.1: Contact Driver](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010501)
+  6. [US1.6.1: Estimate Fare](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010601)
+  7. [US1.7.1: Confirm Request](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010701)
+  8. [US1.8.1: Confirm Driver](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010801)
+2. Status
+  1. [US2.1.1: See Request Status](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-020101)
+3. User Profile
+  1. [US3.1.1: Show User Profile](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-030101)
+  2. [US3.2.1: Edit User Profile](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-030201)
+  3. [US3.3.1: Retrieve Contact](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-030301)
+4. Searching
+  1. [US4.1.1: Browse By Location](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-040101)
+  2. [US4.2.1: Browse By Keyword](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-040201)
+5. Accepting
+  1. [US5.1.1: Accept Request](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050101)
+  2. [US5.2.1: View Accepted Accepted](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050201)
+  3. [US5.3.1: View Rider Acceptance Acceptance](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050301)
+  4. [US5.3.1: Notify Driver Accepted Accepted](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050401)
+8. Offline Behaviour
+  1. [US8.1.1: View Accepted Offline](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080101)
+  2. [US8.2.1: View Requests Offline](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080201)
+  3. [US8.3.1: Request Upon Reconnect](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080301)
+  4. [US8.4.1: Accept Request Upon Reconnect](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080401)
+10. location
+  1. [US10.1.1: Specify Start End](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-100101)
+  2. [US10.2.1: View Start End](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-100201)
+
+
 ## Requests
 
 ### US 01.01.01
@@ -222,10 +256,10 @@ Item          | Description
 :-----------: | :----------------
 Title         | US5.3.1_ViewRiderAcceptance
 Primary Actor | Driver
-Goal          | See if rider accepted driver's acceptance
+Goal          | See if rider accepted driver's offer
 Trigger       | The rider accepted the driver
 Precondition  | The driver accepted a request
-Postcondition | The driver must now fulfill their commitment to the rider
+Postcondition | On success, the driver must now fulfill their commitment to the rider
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider rejects the driver</li><li>Rider cancels request</li></ul>
 Test Cases    |
 
