@@ -1,5 +1,5 @@
 ## Pull Request
-All changes in the future should be submitted as a PR, and each PR should be reviewed and tested before being merge to the master branch.
+All changes to the code in the future should be submitted as a PR, and each PR should be reviewed and tested before being merge to the master branch.
 
 Each PR should be submitted with a correspond issue(attach the issue # at the PR description), the issue could be close once the PR is accepted.
 

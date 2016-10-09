@@ -11,7 +11,7 @@ Trigger       | The rider clicks the request ride button
 Precondition  | The rider already selects the pickup location and destination
 Postcondition | On success the rider may see a dialog to confirm the request
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | 
+Test Cases    | RLC1
 
 ### US 01.02.01
 
@@ -76,7 +76,7 @@ Trigger       | The rider clicks the request ride button
 Precondition  | The rider already selects pickup location and destination
 Postcondition | On success may see a dialog to confirm the estimated fare
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | 
+Test Cases    |
 
 ### US 01.07.01
 
@@ -117,7 +117,7 @@ Trigger       | The user clicks the request from the request list
 Precondition  | The user has an opened request
 Postcondition | On success the user may see a dialog that contains the information about the request
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | 
+Test Cases    |
 
 ## User Profile
 
