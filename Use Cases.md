@@ -19,9 +19,9 @@
   2. [US4.2.1: Browse By Keyword](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-040201)
 5. Accepting
   1. [US5.1.1: Accept Request](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050101)
-  2. [US5.2.1: View Accepted Accepted](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050201)
-  3. [US5.3.1: View Rider Acceptance Acceptance](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050301)
-  4. [US5.3.1: Notify Driver Accepted Accepted](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050401)
+  2. [US5.2.1: View Accepted](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050201)
+  3. [US5.3.1: View Rider Acceptance](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050301)
+  4. [US5.3.1: Notify Driver Accepted](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-050401)
 8. Offline Behaviour
   1. [US8.1.1: View Accepted Offline](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080101)
   2. [US8.2.1: View Requests Offline](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080201)
