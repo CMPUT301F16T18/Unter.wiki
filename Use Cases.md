@@ -197,7 +197,7 @@ Item          | Description
 Title         | US5.1.1_AcceptRequest
 Primary Actor | Driver
 Goal          | Accept a request
-Trigger       | The driver clicks the Accept-Request button.
+Trigger       | The driver clicks the accept request button.
 Precondition  | The driver would like to accept the request and agrees to the terms (ie. fare, distance, etc.)
 Postcondition | On success, the driver can see that they have accepted the request and a notification is sent to the rider: [US1.3.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010301).
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider cancels request</li></ul>
