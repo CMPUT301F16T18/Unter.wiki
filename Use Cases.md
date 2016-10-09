@@ -27,7 +27,7 @@
   2. [US8.2.1: View Requests Offline](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080201)
   3. [US8.3.1: Request Upon Reconnect](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080301)
   4. [US8.4.1: Accept Request Upon Reconnect](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-080401)
-10. location
+10. Location
   1. [US10.1.1: Specify Start End](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-100101)
   2. [US10.2.1: View Start End](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-100201)
 
