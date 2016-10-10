@@ -8,8 +8,8 @@ Once the PR is accepted and pass all tests at [Travis CI](https://travis-ci.org/
 
 ## Style Guide
 
-[Google Java Style Guid](https://google.github.io/styleguide/javaguide.html)
-[Code Style For Android Contributors](https://source.android.com/source/code-style.html)
+[Google Java Style Guid](https://google.github.io/styleguide/javaguide.html)  
+
 1. Please follow thoese coding guidlines
 2. Use 4 spaces as indention
 
@@ -23,3 +23,9 @@ $ cp intellij-java-google-style.xml ~/Library/Preferences/AndroidStudio2.1/codes
 ```
 
 Go to `Preferences -> Editor -> Code Style -> Java`, select `GoogleStyle`
+
+## Note
+* Android Studio 2.1.3
+* JDK 1.7.0_79
+* CompiledSdkVersion 23
+* BuildToolsVersion 22.0.1
