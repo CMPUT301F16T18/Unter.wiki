@@ -75,4 +75,9 @@ Test Case Name| [ShowUserProfile]()
 Item          | Description
 :-----------: | :----------------
 Test Case ID  | ESC2
-Test Case Name| [EditUserProfile]()
+Test Case Name| [SearchRequestByLocation]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | ESC3
+Test Case Name| [SearchRequestByKeyword]()

@@ -207,7 +207,7 @@ Trigger       | The driver clicks the search by geo-location button
 Precondition  | The driver would like to browse and search for open requests by geo-location, and there is open request exist.
 Postcondition | On success the driver may see a list of matching requests
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### US 04.02.01
 
@@ -220,7 +220,7 @@ Trigger       | The driver clicks the search by keyword button
 Precondition  | The driver would like browse and search for open requests by keywords, and there is open request exist
 Postcondition | On success the driver may see a list of matching requests
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [ESC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ## Accepting
 
