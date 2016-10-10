@@ -9,6 +9,9 @@ Welcome to the Unter wiki!
 
 * [Glossary]()
 
-* [Information Sources]()
+* Information Sources
+    - [Android Resources](https://github.com/CMPUT301F16T18/Unter/wiki/Android-Resources)
+    - [Competitive Products](https://github.com/CMPUT301F16T18/Unter/wiki/Competitive-Products)
+    - [Elastic Search Java API](https://www.elastic.co/guide/en/elasticsearch/client/java-api/current/index.html)
 
 * [Contribution Code](https://github.com/CMPUT301F16T18/Unter/wiki/Contribution-Code)
