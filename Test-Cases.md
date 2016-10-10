@@ -1,4 +1,4 @@
-## Contents
+## Table of Contents
 
 * [Model](#Model)
     - User
@@ -10,7 +10,8 @@
 
 
 * [Controller](#Controller)
-    - [RequestListController]()
+    - [RequestListController](#requestlistcontroller)
+    - [ElasticSearchController](#elasticsearchcontroller)
 
 
 ## Model
@@ -33,7 +34,7 @@ Test Case Name| [CurrentRequest]()
 Item          | Description
 :-----------: | :----------------
 Test Case ID  | RLC3
-Test Case Name| [CurrentRequest]()
+Test Case Name| [NotifyRiderRequestAccepted]()
 
 Item          | Description
 :-----------: | :----------------
@@ -43,7 +44,7 @@ Test Case Name| [CancelRequest]()
 Item          | Description
 :-----------: | :----------------
 Test Case ID  | RLC5
-Test Case Name| [CancelRequest]()
+Test Case Name| [ContactDriver]()
 
 Item          | Description
 :-----------: | :----------------
@@ -53,7 +54,25 @@ Test Case Name| [EstimatedFare]()
 Item          | Description
 :-----------: | :----------------
 Test Case ID  | RLC7
-Test Case Name| [ConfirmRequest]()
+Test Case Name| [RiderConfirmRequestComplete]()
 
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RLC8
+Test Case Name| [RiderConfirmDriver]()
 
-### [ElasticsearchController]()
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RLC9
+Test Case Name| [SeeRequestStatus]()
+
+### [ElasticSearchController]()
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | ESC1
+Test Case Name| [ShowUserProfile]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | ESC2
+Test Case Name| [EditUserProfile]()

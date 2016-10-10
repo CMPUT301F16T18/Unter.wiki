@@ -136,7 +136,7 @@ Trigger       | The rider selects one of those drivers who accept the request
 Precondition  | The rider already send a request, and there are more than 1 driver accepts simultaneously
 Postcondition | On success the rider may see a message indicates the acceptance has been accept
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## Status
 
@@ -151,7 +151,7 @@ Trigger       | The user clicks the request from the request list
 Precondition  | The user has an opened request
 Postcondition | On success the user may see a dialog that contains the information about the request
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## User Profile
 
@@ -166,7 +166,7 @@ Trigger       | The user clicks the view profile button
 Precondition  | The user would like to look at his profile
 Postcondition | On success the user may see his username and contact information
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### US 03.02.01
 
@@ -179,7 +179,7 @@ Trigger       | The user clicks the edit button at the profile page
 Precondition  | The user would like to edit his contact information
 Postcondition | On success the user's contact information should be changed
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### US 03.03.01
 
@@ -192,7 +192,7 @@ Trigger       | The user clicks rider's or driver's name at some place, includin
 Precondition  | The user would like to check out others contact information
 Postcondition | On success the user may see the contact information of corresponding user
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ## Searching
 
