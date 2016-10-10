@@ -7,7 +7,7 @@ Welcome to the Unter wiki!
 
 * [Release Planning](https://github.com/CMPUT301F16T18/Unter/wiki/Realease-Planning)
 
-* [Glossary]()
+* [Glossary](https://github.com/CMPUT301F16T18/Unter/wiki/Glossary)
 
 * Information Sources
     - [Android Resources](https://github.com/CMPUT301F16T18/Unter/wiki/Android-Resources)
