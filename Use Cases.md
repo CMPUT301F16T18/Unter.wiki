@@ -11,7 +11,7 @@ Trigger       | The rider clicks the request ride button
 Precondition  | The rider already selects the pickup location and destination
 Postcondition | On success the rider may see a dialog to confirm the request
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | RLC1
+Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### US 01.02.01
 
@@ -24,7 +24,7 @@ Trigger       | The rider clicks the view current requests button
 Precondition  | The rider would like to see current requests he has opened
 Postcondition | On success the user may see a list of open requests
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### US 01.03.01
 
@@ -37,7 +37,7 @@ Trigger       | The driver accepts ride request
 Precondition  | The rider already request a ride
 Postcondition | On success the rider may see a message that indicates the request has been accepted by the driver
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [RLC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### US 01.04.01
 
@@ -50,7 +50,7 @@ Trigger       | The rider clicks the cancel request button of the correponding r
 Precondition  | The rider already send a request and would like to cancel it
 Postcondition | On success the rider may see a message that indicates the request has been cancel
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [RLC4](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### US 01.05.01
 
@@ -76,7 +76,7 @@ Trigger       | The rider clicks the request ride button
 Precondition  | The rider already selects pickup location and destination
 Postcondition | On success may see a dialog to confirm the estimated fare
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [RLC6](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### US 01.07.01
 
@@ -89,7 +89,7 @@ Trigger       | The rider clicks the complete request button
 Precondition  | The rider arrives at the destination, and would like to complete the order
 Postcondition | On success the rider may see a message indicate the order is completed and the payment has been charged
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | [RLC7](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### US 01.08.01
 
