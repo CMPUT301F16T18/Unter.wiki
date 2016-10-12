@@ -97,7 +97,7 @@ Trigger       | The rider clicks the contact driver button
 Precondition  | The rider already request a drive and the request has been accepted, also the rider would like to contact the driver
 Postcondition | On success the rider may talk or send an email to the driver
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    |
+Test Cases    | ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### US 01.06.01
 
