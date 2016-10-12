@@ -66,6 +66,36 @@ Item          | Description
 Test Case ID  | RLC9
 Test Case Name| [SeeRequestStatus]()
 
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RLC10
+Test Case Name| [AcceptRequest]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RLC11
+Test Case Name| [ViewAccepted]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RLC12
+Test Case Name| [ViewRiderAcceptance]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RLC13
+Test Case Name| [NotifyDriverAccepted]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RLC18
+Test Case Name| [SpecifyStartEnd]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RLC19
+Test Case Name| [ViewStartEnd]()
+
 ### [ElasticSearchController]()
 Item          | Description
 :-----------: | :----------------
