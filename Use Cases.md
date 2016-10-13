@@ -53,16 +53,16 @@ Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#r
 
 Item          | Description
 :-----------: | :----------------
-Title         | Rider checks current request
-Primary Actor | Rider
+Title         | User checks current request
+Primary Actor | User
 Goal          | See current open requests
-Trigger       | The rider clicks the view current requests button
-Precondition  | The rider would like to see current requests he has opened
+Trigger       | The user clicks the view current requests button
+Precondition  | The user has open request and would like to see them
 Postcondition | On success the user may see open request
-Basic Flow    | <ul><li>Rider clicks the button</li><li>System loads open request</li><li>Rider sees current open request</li></ul>
+Basic Flow    | <ul><li>User clicks the button</li><li>System loads open request</li><li>User sees current open request</li></ul>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load request</li></ul>
-Related Artifacts | US 01.02.01
-Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Related Artifacts | US 01.02.01 US 02.01.01
+Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 01.03.01
 
@@ -137,21 +137,6 @@ Postcondition | On success the rider accepts the request
 Basic Flow    | <ul><li>Rider clicks the view current requests button</li><li>Rider clicks the correponds request</li><li>Rider may see a list of accepted driver</li><li>Rider clicks one of them</li><li>System promots rider to confirm</li><li>Rider confirms</li><li>System updates it to the server</li></ul>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirms the request</li></ul>
 Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
-
-## Status
-
-### US 02.01.01
-
-Item          | Description
-:-----------: | :----------------
-Title         | US2.1.1_SeeRequestStatus
-Primary Actor | User
-Goal          | Display status of request the user is involved in
-Trigger       | The user clicks the request from the request list
-Precondition  | The user has an opened request
-Postcondition | On success the user may see a dialog that contains the information about the request
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## User Profile
 
