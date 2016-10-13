@@ -1,5 +1,7 @@
 * [Home](https://github.com/CMPUT301F16T18/Unter/wiki)
-* [Requirment Specification](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases)
+* Requirment Specification
+  - [Use Cases](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases)
+  - [Test Cases](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases)
 * [UI Mockup and Storyboard](https://github.com/CMPUT301F16T18/Unter/wiki/UI-Mockup-and-Storyboard)
 * [Release Planning](https://github.com/CMPUT301F16T18/Unter/wiki/Realease-Planning)
 * [Glossary](https://github.com/CMPUT301F16T18/Unter/wiki/Glossary)
