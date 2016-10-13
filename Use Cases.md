@@ -136,48 +136,40 @@ Precondition  | The rider already sent a request, and there are more than one dr
 Postcondition | On success the rider accepts the request
 Basic Flow    | <ul><li>Rider clicks the view current requests button</li><li>Rider clicks the correponds request</li><li>Rider may see a list of accepted driver</li><li>Rider clicks one of them</li><li>System promots rider to confirm</li><li>Rider confirms</li><li>System updates it to the server</li></ul>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirms the request</li></ul>
+Related Artifacts | US 01.02.01 US 01.08.01
 Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## User Profile
 
-### US 03.01.01
+### UC 02.01.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US3.1.1_ShowUserProfile
+Title         | Show user profile
 Primary Actor | User
-Goal          | Have a profile with unique username and user contact info
+Goal          | User would like to see his profile
 Trigger       | The user clicks the view profile button
 Precondition  | The user would like to look at his profile
 Postcondition | On success the user may see his username and contact information
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
+Basic Flow    | <ul><li>User click the user profile button</li><li>Sytem loads user profile from local or the server and display it</li></ul>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li></ul>
+Related Artifacts | US 03.01.01
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
-### US 03.02.01
+### US 02.02.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US3.2.1_EditUserProfile
+Title         | Edit user profile
 Primary Actor | User
-Goal          | User can edit their contact info
-Trigger       | The user clicks the edit button at the profile page
-Precondition  | The user would like to edit his contact information
+Goal          | The use would like to edit his profile
+Trigger       | The user clicks the save button at the profile page
+Precondition  | The user would like to edit his contact information, and he already opens the user profile page
 Postcondition | On success the user's contact information should be changed
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
-
-### US 03.03.01
-
-Item          | Description
-:-----------: | :----------------
-Title         | US3.3.1_RetrieveContact
-Primary Actor | User
-Goal          | Enable user to retrieve contact info for a username when presented
-Trigger       | The user clicks rider's or driver's name at some place, including [US2.1.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-020101), [US1.8.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010801), [US1.5.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010501)
-Precondition  | The user would like to check out others contact information
-Postcondition | On success the user may see the contact information of corresponding user
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
+Basic Flow    | <ul><li>User edits the profile</li><ul>User clicks the save button</ul><li>Systems save changes and upload it the server</li></ul>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li><li>System fails to save changed user profile</li></ul>
+Related Artifacts | US 03.02.01 US 03.01.01
+Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ## Searching
 
