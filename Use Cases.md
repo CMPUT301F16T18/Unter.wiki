@@ -34,109 +34,109 @@
 
 ## Requests
 
-### US 01.01.01
+### UC 01.01.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US1.1.1_RequestRides
+Title         | Rider request ride
 Primary Actor | Rider
 Goal          | Request rides between two locations
 Trigger       | The rider clicks the request ride button
-Precondition  | The rider already selects the pickup location and destination
-Postcondition | On success the rider may see a dialog to confirm the request
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Precondition  | The rider knows the pickup location and destination
+Postcondition | On success the rider sends a ride request
+Basic Flow    | <ul><li>Rider enters pickup location and destination</li><li>System suggest user the estimate fair</li><li>Rider may accept the price or specify another price</li><li>Rider sends out the request</li><li>System sends request to drivers</li></ul>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to send request</li></ul>
+Related Artifacts | US 01.01.01 US 01.06.01 US 10.01.01
+Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC6](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### US 01.02.01
+### UC 01.02.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US1.2.1_SeeCurrentRequests
+Title         | Rider checks current request
 Primary Actor | Rider
-Goal          | See current requests that have open
+Goal          | See current open requests
 Trigger       | The rider clicks the view current requests button
 Precondition  | The rider would like to see current requests he has opened
-Postcondition | On success the user may see a list of open requests
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
+Postcondition | On success the user may see open request
+Basic Flow    | <ul><li>Rider clicks the button</li><li>System loads open request</li><li>Rider sees current open request</li></ul>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load request</li></ul>
+Related Artifacts | US 01.02.01
 Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### US 01.03.01
+### UC 01.03.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US1.3.1_NotifyRiderRequestAccepted
+Title         | Notify rider request is accepted
 Primary Actor | Rider
-Goal          | Notify rider if request if accepted
+Goal          | Notify rider request is accepted
 Trigger       | The driver accepts ride request
-Precondition  | The rider already request a ride
+Precondition  | The rider already requests a ride
 Postcondition | On success the rider may see a message that indicates the request has been accepted by the driver
+Basic Flow    | <ul><li>System promots a dialog or notification bar indicates rider that the request has been accepted</li></ul>
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [RLC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Related Artifacts | US 01.03.01 US 05.01.01
+Test Cases    | [RLC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### US 01.04.01
+### UC 01.04.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US1.4.1_CancelRequests
+Title         | Rider cancel request
 Primary Actor | Rider
 Goal          | Cancel requests
 Trigger       | The rider clicks the cancel request button of the corresponding request
 Precondition  | The rider already send a request and would like to cancel it
-Postcondition | On success the rider may see a message that indicates the request has been cancel
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [RLC4](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Postcondition | On success the request will be cancel
+Basic Flow    | <ul><li>Rider clicks the view current requests button</li><li>Rider clicks the request to cancel</li><li>Rider click the confirm request button</li><li>System cancels the ride request</li></ul>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to cancel request</li></ul>
+Related Artifacts | US 01.02.01 US 01.04.01
+Test Cases    | [RLC4](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### US 01.05.01
+### UC 01.05.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US1.5.1_ContactDriver
+Title         | Rider contacts driver
 Primary Actor | Rider
-Goal          | Phone or email the driver who accepted a request
+Goal          | Call or email the driver who accepted a request
 Trigger       | The rider clicks the contact driver button
 Precondition  | The rider already request a drive and the request has been accepted, also the rider would like to contact the driver
 Postcondition | On success the rider may talk or send an email to the driver
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
+Basic Flow    | <ul><li>Rider clicks the view current requests button</li><li>Rider clicks the correpond request</li><li>System promots rider whether he would like to email or call the driver</li><li>Rider clicks the email or call button</li><li>System would contacts the driver</li></ul>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load driver profile</li></ul>
+Related Artifacts | US 01.05.01 US 01.02.01 US 03.01.01 US 03.03.01
+Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
-### US 01.06.01
-
-Item          | Description
-:-----------: | :----------------
-Title         | US1.6.1_EstimateFare
-Primary Actor | Rider
-Goal          | Get estimate of fare to offer driver
-Trigger       | The rider clicks the request ride button
-Precondition  | The rider already selects pickup location and destination
-Postcondition | On success may see a dialog to confirm the estimated fare
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [RLC6](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
-
-### US 01.07.01
+### UC 01.06.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US1.7.1_ConfirmRequest
+Title         | Rider confirms the request is completed
 Primary Actor | Rider
-Goal          | Confirm completion of request and enable payment
+Goal          | Confirm completion of request and pay
 Trigger       | The rider clicks the complete request button
 Precondition  | The rider arrives at the destination, and would like to complete the order
-Postcondition | On success the rider may see a message indicate the order is completed and the payment has been charged
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [RLC7](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Postcondition | On success the rider confirmed the request, and the driver gets the money
+Basic Flow    | <ul><li>Rider clicks the view current requests button</li><li>Rider clicks the correponds request</li><li>System promots rider to complete the request</li><li>Rider comfirms completion</li><li>System gives money to the driver</li></ul>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirm request</li></ul>
+Related Artifacts | US 01.02.01 US 01.07.01
+Test Cases    | [RLC7](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### US 01.08.01
+### UC 01.07.01
 
 Item          | Description
 :-----------: | :----------------
-Title         | US1.8.1_ConfirmDriver
+Title         | Rider confirms a driver's acceptance
 Primary Actor | Rider
-Goal          | Confirm driver's acceptance; rider can choose if >1 driver accepts
-Trigger       | The rider selects one of those drivers who accept the request
-Precondition  | The rider already send a request, and there are more than 1 driver accepts simultaneously
-Postcondition | On success the rider may see a message indicates the acceptance has been accept
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Goal          | Confirm driver's acceptance; rider can choose if there are more than one drivers accept the request
+Trigger       | The rider selects one of those drivers
+Precondition  | The rider already sent a request, and there are more than one driver accepts simultaneously
+Postcondition | On success the rider accepts the request
+Basic Flow    | <ul><li>Rider clicks the view current requests button</li><li>Rider clicks the correponds request</li><li>Rider may see a list of accepted driver</li><li>Rider clicks one of them</li><li>System promots rider to confirm</li><li>Rider confirms</li><li>System updates it to the server</li></ul>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirms the request</li></ul>
+Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## Status
 
