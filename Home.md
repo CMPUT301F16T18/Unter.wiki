@@ -15,5 +15,3 @@ Welcome to the Unter wiki!
     - [Elastic Search Java API](https://www.elastic.co/guide/en/elasticsearch/client/java-api/current/index.html)
 
 * [Contribution Code](https://github.com/CMPUT301F16T18/Unter/wiki/Contribution-Code)
-
-* [UI Mockup and Storyboard](https://github.com/CMPUT301F16T18/Unter/wiki/UI-Mockup-and-Storyboard)
