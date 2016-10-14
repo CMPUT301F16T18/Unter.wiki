@@ -6,11 +6,11 @@
 
 * **Car**: The vehicle that owned by a driver, and it is registered under the Unter.
 
-* **Trip**:
+* **Trip**: The route between the pickup location and destination.
 
 * **Request**: A request that a rider will post in order to require a rider. A pickup location and destination have to been decided before the request is sent, and cannot be changed once it is out. A request could be accepted by multiple drivers, and the rider has the right to accept one of the acceptance.
 
-* **Fare**: Trip fare is fixed once the request is sent, and the price is calculated base on the distance between pickup location and destination. No cancleation fee is required if the rider decides to not take the ride.(Fare: CA$10/km)
+* **Fare**: Trip fare is fixed once the request is sent, and the price is calculated base on the distance between pickup location and destination. No cancelation fee is required if the rider decides to not take the ride.(Fare: CA$0.50/km)
 
 * **Pickup Location**: A pickup location is the place that the driver will pickup the rider. The location is decided by the rider, and it cannot change once the request is sent.
 
