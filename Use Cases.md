@@ -119,7 +119,7 @@ Precondition  | The user would like to look at his profile
 Postcondition | On success the user may see his username and contact information
 Basic Flow    | <ol><li>User click the user profile button</li><li>System loads user profile from local or the server and display it</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li></ul>
-Related Artifacts | UC 3.1
+Related Artifacts |
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### UC 2.2
@@ -134,7 +134,7 @@ Precondition  | The user would like to edit his contact information, and he alre
 Postcondition | On success the user's contact information should be changed
 Basic Flow    | <ol><li>User edits the profile</li><li>User clicks the save button</li><li>Systems save changes and upload it the server</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li><li>System fails to save changed user profile</li></ul>
-Related Artifacts | UC 3.2, UC 3.1
+Related Artifacts |
 Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ## Searching
