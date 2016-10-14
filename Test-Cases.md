@@ -1,9 +1,8 @@
 ## Table of Contents
 
-* [Controller](#Controller)
-    - [RequestListController](#requestlistcontroller)
-    - [ElasticSearchController](#elasticsearchcontroller)
-    - [FileSystemController](#filesystemcontroller)
+- [RequestListController](#requestlistcontroller)
+- [ElasticSearchController](#elasticsearchcontroller)
+- [FileSystemController](#filesystemcontroller)
 
 ### RequestListController
 [Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/RequestListControllerTest.java)
