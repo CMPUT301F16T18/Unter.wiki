@@ -178,7 +178,7 @@ Primary Actor | Driver
 Goal          | As a driver, accept a request
 Trigger       | The driver clicks the accept request button.
 Precondition  | The driver would like to accept the request and agrees to the terms (ie. fare, distance, etc.)
-Postcondition | On success, the driver can see that they have accepted the request and a notification is sent to the rider: [UC1.3.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010301).
+Postcondition | On success, the driver can see that they have accepted the request and a notification is sent to the rider: [UC 1.3](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010301).
 Basic Flow    | <ol><li>The driver browses for open ride requests</li><li>The system displays open requests based on the driver's search</li><li>The driver sees a request they agree with and choose to accept it</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider cancels request</li><li>There are no open requests</li></ul>
 Related Artifacts | UC 4.1, UC 4.2
@@ -224,8 +224,8 @@ Trigger       | The rider accepted the driver's offer as per [UC 1.8](https://gi
 Precondition  | The driver accepted a request and the rider agrees to their offer
 Postcondition | On success, the driver may see a message that indicates they have been selected
 Basic Flow    | <ol><li>The driver accepts a request</li><li>The rider accepts their offer</li><li>System provides the driver with a notification saying they've been selected</li></ol>
-Exceptions    | <ul><li>Application lost connection to server</li><li>Driver was not selected</li></ul>
-Related Artifacts | UC 5.1, UC 5.3, UC1.3, UC 1.7 
+Exceptions    | <ul><li>Application lost connection to server</li><li>Driver was not selected</li><li>RIder cancels request</li></ul>
+Related Artifacts | UC 5.1, UC 5.3, UC1.3, UC 1.7
 Test Cases    | [RLC13](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## Offline Behaviour
@@ -234,13 +234,15 @@ Test Cases    | [RLC13](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC8.1.1_ViewAcceptedOffline
+Title         | ViewAcceptedOffline
 Primary Actor | Driver
 Goal          | See previously accepted requests when offline
-Trigger       | The driver clicks an accepted request
-Precondition  | The driver is offline and wishes to view a request
+Trigger       | The driver clicks view accepted requests button
+Precondition  | The driver is offline and wishes to view their accepted request(s)
 Postcondition | On success, the driver can view a request they have accepted (while previously online) as per [UC2.1.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-020101)
-Exceptions    |
+Basic Flow    | <ol><li>The driver has previously accepted requests while online</li><li>The driver chooses to view their accepted requests and is now offline</li><li>The system displays the list of previously accepted requests</li></ol>
+Exceptions    | <ul><li>The driver has no previously accepted requests</li></ul>
+Related Artifacts | UC 5.2
 Test Cases    |
 
 ### UC 8.2
@@ -253,7 +255,9 @@ Goal          | View previously made requests when offline
 Trigger       | Rider presses view current requests button while offline
 Precondition  | The rider is offline and wishes to view their requests made while previously online
 Postcondition | On success, the offline rider should see the requests they made while online
-Exceptions    |
+Basic Flow    | <ol><li>The rider has previously made requests while offline</li><li>The rider is now offline and wishes to view their requests</li><li>The system provides them with a list of their requests</li></ol>
+Exceptions    | <ul><li>The rider has no previously made requests</li></ul>
+Related Artifacts | UC 1.2
 Test Cases    |
 
 ### UC 8.3
@@ -266,7 +270,9 @@ Goal          | Make requests while offline that will be sent once reconnected
 Trigger       | The rider sends a request while disconnected.
 Precondition  | While offline, the rider generates and sends a request
 Postcondition | On success, the generated request should send automatically upon reconnecting
-Exceptions    |
+Basic Flow    | <ol><li>The rider is offline and wishes to request a ride</li><li>The system caches the request and upon reconnecting, forwards it</li></ol>
+Exceptions    | <ul><li>The system fails to send the request</li></ul>
+Related Artifacts | UC 1.1
 Test Cases    |
 
 ### UC 8.4
@@ -278,8 +284,10 @@ Primary Actor | Driver
 Goal          | Accept requests while offline that will be sent once reconnected
 Trigger       | The driver presses the accept button while offline
 Precondition  | The driver is offline and accepts a ride request
-Postcondition | On success, the acceptance will be sent automatically upon reconnecting. Generates a notification to rider: [UC1.3.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010301)
-Exceptions    |
+Postcondition | On success, the acceptance will be sent automatically upon reconnecting
+Basic Flow    | <ol><li>The driver is offline and views available requests</li><li>The driver chooses to accept one of the requests</li><li>Upon reconnecting to the server, the system forwards the accept</li></ol>
+Exceptions    | <ul><li>Rider cancels request before the driver reconnects</li></ul>
+Related Artifacts | UC 5.1
 Test Cases    |
 
 ## Location
@@ -294,6 +302,7 @@ Goal          | Specify start and end locations on a map for a request
 Trigger       | The rider clicks the select start/end buttons
 Precondition  | The rider generates a request
 Postcondition | On success, the rider should be able to specify their desired start/end and should be able to review the locations before sending request
+Basic Flow    | <ol><li>The rider generates a new request</li><li>System prompts rider to input start/end locations</li></ol>
 Exceptions    | <ul><li>Application disconnected from server</li><li>Invalid location</li><li>Error with map API</li></ul>
 Test Cases    | [RLC18](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
@@ -307,5 +316,7 @@ Goal          | View start and end locations on a map for a request
 Trigger       | The driver opens the request to see its details
 Precondition  | The driver searches for ride requests and selects one
 Postcondition | On success, the driver should see, on a map, the start and end locations of the request
+Basic Flow    | <ol><li>The driver selects a request from their search results</li><li>The system displays the request along with the start/end destinations</li></ol>
 Exceptions    | <ul><li>Application disconnected from server</li><li>Error with map API</li></ul>
+Related Artifacts | UC 4.1, UC 4.2
 Test Cases    | [RLC19](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
