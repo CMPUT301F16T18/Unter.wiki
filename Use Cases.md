@@ -249,7 +249,7 @@ Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#f
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC8.2.1_ViewRequestsOffline
+Title         | ViewRequestsOffline
 Primary Actor | Rider
 Goal          | View previously made requests when offline
 Trigger       | Rider presses view current requests button while offline
@@ -264,7 +264,7 @@ Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#f
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC8.3.1_RequestUponReconnect
+Title         | RequestUponReconnect
 Primary Actor | Rider
 Goal          | Make requests while offline that will be sent once reconnected
 Trigger       | The rider sends a request while disconnected.
@@ -279,7 +279,7 @@ Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#f
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC8.4.1_AcceptRequestUponReconnect
+Title         | AcceptRequestUponReconnect
 Primary Actor | Driver
 Goal          | Accept requests while offline that will be sent once reconnected
 Trigger       | The driver presses the accept button while offline
@@ -296,7 +296,7 @@ Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#f
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC10.0.1_SpecifyStartEnd
+Title         | SpecifyStartEnd
 Primary Actor | Rider
 Goal          | Specify start and end locations on a map for a request
 Trigger       | The rider clicks the select start/end buttons
@@ -310,7 +310,7 @@ Test Cases    | [RLC14](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC10.2.1_ViewStartEnd
+Title         | ViewStartEnd
 Primary Actor | Driver
 Goal          | View start and end locations on a map for a request
 Trigger       | The driver opens the request to see its details
