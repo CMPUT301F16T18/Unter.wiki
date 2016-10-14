@@ -20,7 +20,8 @@
 
 ## Controller
 
-### [RequestListController](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/RequestListControllerTest.java)
+### [RequestListController](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/RequestListControllerTest.java)  
+[Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/RequestListControllerTest.java)
 Item          | Description
 :-----------: | :----------------
 Test Case ID  | RLC1
@@ -96,7 +97,8 @@ Item          | Description
 Test Case ID  | RLC19
 Test Case Name| [ViewStartEnd]()
 
-### [ElasticSearchController](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/ElasticSearchControllerTest.java)
+### [ElasticSearchController](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/ElasticSearchControllerTest.java)  
+[Code]((https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/ElasticSearchControllerTest.java))
 Item          | Description
 :-----------: | :----------------
 Test Case ID  | ESC1
