@@ -1,6 +1,6 @@
 ## Requests
 
-### UC 1.0.1
+### UC 1.1
 
 Item          | Description
 :-----------: | :----------------
@@ -15,7 +15,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.01.01 UC 01.06.01 UC 10.01.01
 Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC6](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 1.0.2
+### UC 1.2
 
 Item          | Description
 :-----------: | :----------------
@@ -30,7 +30,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.02.01 UC 02.01.01
 Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 1.0.3
+### UC 1.3
 
 Item          | Description
 :-----------: | :----------------
@@ -45,7 +45,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Related Artifacts | UC 01.03.01 UC 05.01.01
 Test Cases    | [RLC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 1.0.4
+### UC 1.4
 
 Item          | Description
 :-----------: | :----------------
@@ -60,7 +60,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.02.01 UC 01.04.01
 Test Cases    | [RLC4](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 1.0.5
+### UC 1.5
 
 Item          | Description
 :-----------: | :----------------
@@ -75,7 +75,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.05.01 UC 01.02.01 UC 03.01.01 UC 03.03.01
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
-### UC 1.0.6
+### UC 1.6
 
 Item          | Description
 :-----------: | :----------------
@@ -90,7 +90,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.02.01 UC 01.07.01
 Test Cases    | [RLC7](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 1.0.7
+### UC 1.7
 
 Item          | Description
 :-----------: | :----------------
@@ -107,7 +107,7 @@ Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#r
 
 ## User Profile
 
-### UC 2.0.1
+### UC 2.1
 
 Item          | Description
 :-----------: | :----------------
@@ -122,7 +122,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 03.01.01
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
-### UC 2.0.2
+### UC 2.2
 
 Item          | Description
 :-----------: | :----------------
@@ -139,7 +139,7 @@ Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#e
 
 ## Searching
 
-### UC 04.01.01
+### UC 4.1
 
 Item          | Description
 :-----------: | :----------------
@@ -152,7 +152,7 @@ Postcondition | On success the driver may see a list of matching requests
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
-### UC 04.02.01
+### UC 4.2
 
 Item          | Description
 :-----------: | :----------------
@@ -167,7 +167,7 @@ Test Cases    | [ESC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#e
 
 ## Accepting
 
-### UC 05.01.01
+### UC 5.1
 
 Item          | Description
 :-----------: | :----------------
@@ -180,7 +180,7 @@ Postcondition | On success, the driver can see that they have accepted the reque
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider cancels request</li></ul>
 Test Cases    | [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 05.02.01
+### UC 5.2
 
 Item          | Description
 :-----------: | :----------------
@@ -193,7 +193,7 @@ Postcondition | On success, the driver is provided a list of their accepted requ
 Exceptions    |<ul><li>Rider cancels request</li></ul>
 Test Cases    | [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller), [RL11](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 05.03.01
+### UC 5.3
 
 Item          | Description
 :-----------: | :----------------
@@ -206,7 +206,7 @@ Postcondition | On success, the driver must now fulfill their commitment to the 
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider rejects the driver</li><li>Rider cancels request</li></ul>
 Test Cases    | [RLC12](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 05.04.01
+### UC 5.4
 
 Item          | Description
 :-----------: | :----------------
@@ -221,7 +221,7 @@ Test Cases    | [RLC13](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#
 
 ## Offline Behaviour
 
-### UC 08.01.01
+### UC 8.1
 
 Item          | Description
 :-----------: | :----------------
@@ -234,7 +234,7 @@ Postcondition | On success, the driver can view a request they have accepted (wh
 Exceptions    |
 Test Cases    |
 
-### UC 08.02.01
+### UC 8.2
 
 Item          | Description
 :-----------: | :----------------
@@ -247,7 +247,7 @@ Postcondition | On success, the offline rider should see the requests they made 
 Exceptions    |
 Test Cases    |
 
-### UC 08.03.01
+### UC 8.3
 
 Item          | Description
 :-----------: | :----------------
@@ -260,7 +260,7 @@ Postcondition | On success, the generated request should send automatically upon
 Exceptions    |
 Test Cases    |
 
-### UC 08.04.01
+### UC 8.4
 
 Item          | Description
 :-----------: | :----------------
@@ -275,7 +275,7 @@ Test Cases    |
 
 ## Location
 
-### UC 10.01.01
+### UC 10.1
 
 Item          | Description
 :-----------: | :----------------
@@ -288,7 +288,7 @@ Postcondition | On success, the rider should be able to specify their desired st
 Exceptions    | <ul><li>Application disconnected from server</li><li>Invalid location</li><li>Error with map API</li></ul>
 Test Cases    | [RLC18](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 10.02.01
+### UC 10.2
 
 Item          | Description
 :-----------: | :----------------
