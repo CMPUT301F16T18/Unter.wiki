@@ -243,7 +243,7 @@ Postcondition | On success, the driver can view a request they have accepted (wh
 Basic Flow    | <ol><li>The driver has previously accepted requests while online</li><li>The driver chooses to view their accepted requests and is now offline</li><li>The system displays the list of previously accepted requests</li></ol>
 Exceptions    | <ul><li>The driver has no previously accepted requests</li></ul>
 Related Artifacts | UC 5.2
-Test Cases    |
+Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
 
 ### UC 8.2
 
@@ -258,7 +258,7 @@ Postcondition | On success, the offline rider should see the requests they made 
 Basic Flow    | <ol><li>The rider has previously made requests while offline</li><li>The rider is now offline and wishes to view their requests</li><li>The system provides them with a list of their requests</li></ol>
 Exceptions    | <ul><li>The rider has no previously made requests</li></ul>
 Related Artifacts | UC 1.2
-Test Cases    |
+Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
 
 ### UC 8.3
 
@@ -273,7 +273,7 @@ Postcondition | On success, the generated request should send automatically upon
 Basic Flow    | <ol><li>The rider is offline and wishes to request a ride</li><li>The system caches the request and upon reconnecting, forwards it</li></ol>
 Exceptions    | <ul><li>The system fails to send the request</li></ul>
 Related Artifacts | UC 1.1
-Test Cases    |
+Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
 
 ### UC 8.4
 
@@ -288,7 +288,7 @@ Postcondition | On success, the acceptance will be sent automatically upon recon
 Basic Flow    | <ol><li>The driver is offline and views available requests</li><li>The driver chooses to accept one of the requests</li><li>Upon reconnecting to the server, the system forwards the accept</li></ol>
 Exceptions    | <ul><li>Rider cancels request before the driver reconnects</li></ul>
 Related Artifacts | UC 5.1
-Test Cases    |
+Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
 
 ## Location
 
@@ -304,7 +304,7 @@ Precondition  | The rider generates a request
 Postcondition | On success, the rider should be able to specify their desired start/end and should be able to review the locations before sending request
 Basic Flow    | <ol><li>The rider generates a new request</li><li>System prompts rider to input start/end locations</li></ol>
 Exceptions    | <ul><li>Application disconnected from server</li><li>Invalid location</li><li>Error with map API</li></ul>
-Test Cases    | [RLC18](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RLC14](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 10.2
 
@@ -319,4 +319,4 @@ Postcondition | On success, the driver should see, on a map, the start and end l
 Basic Flow    | <ol><li>The driver selects a request from their search results</li><li>The system displays the request along with the start/end destinations</li></ol>
 Exceptions    | <ul><li>Application disconnected from server</li><li>Error with map API</li></ul>
 Related Artifacts | UC 4.1, UC 4.2
-Test Cases    | [RLC19](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RLC15](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
