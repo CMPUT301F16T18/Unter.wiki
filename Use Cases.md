@@ -4,7 +4,7 @@
 
 Item          | Description
 :-----------: | :----------------
-Title         | Rider requests ride
+Title         | RiderRequestsRide
 Primary Actor | Rider
 Goal          | Request rides between two locations
 Trigger       | The rider clicks the request ride button
@@ -12,14 +12,14 @@ Precondition  | The rider knows the pickup location and destination
 Postcondition | On success the rider sends a ride request
 Basic Flow    | <ol><li>Rider enters pickup location and destination</li><li>System suggest user the estimate fair</li><li>Rider may accept the price or specify another price</li><li>Rider sends out the request</li><li>System sends request to drivers</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to send request</li></ul>
-Related Artifacts | UC 01.01.01 UC 01.06.01 UC 10.01.01
+Related Artifacts | UC 1.1, UC 1.6, UC 10.1
 Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC6](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.2
 
 Item          | Description
 :-----------: | :----------------
-Title         | Rider checks current request
+Title         | RiderChecksRequests
 Primary Actor | Rider
 Goal          | See current open requests
 Trigger       | The user clicks the view current requests button
@@ -27,82 +27,82 @@ Precondition  | The user has open requests and would like to see them
 Postcondition | On success, the user sees a list of their open requests
 Basic Flow    | <ol><li>User clicks the button</li><li>System loads open request</li><li>User sees current open request</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load request</li><li>Rider has no open requests</li></ul>
-Related Artifacts | UC 01.02.01 UC 02.01.01
+Related Artifacts | UC 1.2, UC 2.1
 Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.3
 
 Item          | Description
 :-----------: | :----------------
-Title         | Notify rider request is accepted
+Title         | NotifyRiderRequestAccepted
 Primary Actor | Rider
 Goal          | Notify rider request is accepted
 Trigger       | The driver accepts ride request
 Precondition  | The rider already requests a ride
 Postcondition | On success the rider may see a message that indicates the request has been accepted by the driver
-Basic Flow    | <ol><li>System promots a dialog or notification bar indicates rider that the request has been accepted</li></ol>
+Basic Flow    | <ol><li>System prompts a dialog or notification bar indicates rider that the request has been accepted</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Related Artifacts | UC 01.03.01 UC 05.01.01
+Related Artifacts | UC 1.3, UC 5.1
 Test Cases    | [RLC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.4
 
 Item          | Description
 :-----------: | :----------------
-Title         | Rider cancel request
+Title         | RiderCancelRequest
 Primary Actor | Rider
-Goal          | Cancel requests
+Goal          | The rider can cancel a previously made request
 Trigger       | The rider clicks the cancel request button of the corresponding request
 Precondition  | The rider already send a request and would like to cancel it
 Postcondition | On success the request will be cancel
 Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the request to cancel</li><li>Rider click the confirm request button</li><li>System cancels the ride request</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to cancel request</li></ul>
-Related Artifacts | UC 01.02.01 UC 01.04.01
+Related Artifacts | UC 1.2, UC 1.4
 Test Cases    | [RLC4](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.5
 
 Item          | Description
 :-----------: | :----------------
-Title         | Rider contacts driver
+Title         | RiderContactsDriver
 Primary Actor | Rider
 Goal          | Call or email the driver who accepted a request
 Trigger       | The rider clicks the contact driver button
 Precondition  | The rider already request a drive and the request has been accepted, also the rider would like to contact the driver
 Postcondition | On success the rider may talk or send an email to the driver
-Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the correpond request</li><li>System promots rider whether he would like to email or call the driver</li><li>Rider clicks the email or call button</li><li>System would contacts the driver</li></ol>
+Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the corresponding request</li><li>System prompts rider whether he would like to email or call the driver</li><li>Rider clicks the email or call button</li><li>System would contacts the driver</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load driver profile</li></ul>
-Related Artifacts | UC 01.05.01 UC 01.02.01 UC 03.01.01 UC 03.03.01
+Related Artifacts | UC 1.5, UC 1.2, UC 3.1, UC 3.3
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### UC 1.6
 
 Item          | Description
 :-----------: | :----------------
-Title         | Rider confirms the request is completed
+Title         | RiderConfirmsComplete
 Primary Actor | Rider
 Goal          | Confirm completion of request and pay
 Trigger       | The rider clicks the complete request button
 Precondition  | The rider arrives at the destination, and would like to complete the order
 Postcondition | On success the rider confirmed the request, and the driver gets the money
-Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the correponds request</li><li>System promots rider to complete the request</li><li>Rider comfirms completion</li><li>System gives money to the driver</li></ol>
+Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the corresponding request</li><li>System prompts rider to complete the request</li><li>Rider confirms completion</li><li>System gives money to the driver</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirm request</li></ul>
-Related Artifacts | UC 01.02.01 UC 01.07.01
+Related Artifacts | UC 1.2, UC 1.7
 Test Cases    | [RLC7](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.7
 
 Item          | Description
 :-----------: | :----------------
-Title         | Rider confirms a driver's acceptance
+Title         | RiderConfirmDriver
 Primary Actor | Rider
 Goal          | Confirm driver's acceptance; rider can choose if there are more than one drivers accept the request
 Trigger       | The rider selects one of those drivers
 Precondition  | The rider already sent a request, and there are more than one driver accepts simultaneously
 Postcondition | On success the rider accepts the request
-Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the correponds request</li><li>Rider may see a list of accepted driver</li><li>Rider clicks one of them</li><li>System promots rider to confirm</li><li>Rider confirms</li><li>System updates it to the server</li></ol>
+Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the corresponding request</li><li>Rider may see a list of accepted driver</li><li>Rider clicks one of them</li><li>System prompts rider to confirm</li><li>Rider confirms</li><li>System updates it to the server</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirms the request</li></ul>
-Related Artifacts | UC 01.02.01 UC 01.08.01
+Related Artifacts | UC 1.2, UC 1.8
 Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## User Profile
@@ -111,22 +111,22 @@ Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#r
 
 Item          | Description
 :-----------: | :----------------
-Title         | Show user profile
+Title         | ShowUserProfile
 Primary Actor | User
-Goal          | User would like to see his profile
+Goal          | User's profile is displayed
 Trigger       | The user clicks the view profile button
 Precondition  | The user would like to look at his profile
 Postcondition | On success the user may see his username and contact information
-Basic Flow    | <ol><li>User click the user profile button</li><li>Sytem loads user profile from local or the server and display it</li></ol>
+Basic Flow    | <ol><li>User click the user profile button</li><li>System loads user profile from local or the server and display it</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li></ul>
-Related Artifacts | UC 03.01.01
+Related Artifacts | UC 3.1
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### UC 2.2
 
 Item          | Description
 :-----------: | :----------------
-Title         | Edit user profile
+Title         | EditUserProfile
 Primary Actor | User
 Goal          | The use would like to edit his profile
 Trigger       | The user clicks the save button at the profile page
@@ -134,7 +134,7 @@ Precondition  | The user would like to edit his contact information, and he alre
 Postcondition | On success the user's contact information should be changed
 Basic Flow    | <ol><li>User edits the profile</li><li>User clicks the save button</li><li>Systems save changes and upload it the server</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li><li>System fails to save changed user profile</li></ul>
-Related Artifacts | UC 03.02.01 UC 03.01.01
+Related Artifacts | UC 3.2, UC 3.1
 Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ## Searching
@@ -143,26 +143,28 @@ Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#e
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC4.1.1_BrowseByLocation
+Title         | BrowseByLocation
 Primary Actor | Driver
 Goal          | Browse and search for requests by location
 Trigger       | The driver clicks the search by geo-location button
 Precondition  | The driver would like to browse and search for open requests by geo-location, and there is open request exist.
 Postcondition | On success the driver may see a list of matching requests
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
+Basic Flow    | <ol><li>Driver searches for available requests near their location</li><li>System displays open requests based on the given location</li></ol>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests in their area</li></ul>
 Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### UC 4.2
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC4.2.1_BrowseByKeyword
+Title         | BrowseByKeyword
 Primary Actor | Driver
 Goal          | Browse and search for requests by keyword
 Trigger       | The driver clicks the search by keyword button
-Precondition  | The driver would like browse and search for open requests by keywords, and there is open request exist
+Precondition  | The driver would like browse and search for open requests by keywords
 Postcondition | On success the driver may see a list of matching requests
-Exceptions    | <ul><li>Application lost connection to the server</li></ul>
+Basic Flow    | <ol><li>Driver chooses to search for open requests by keyword</li><li>System prompts them to input their keyword(s)</li><li>System displays available requests with the specified keyword</li></ol>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests with the matching keyword(s)</li></ul>
 Test Cases    | [ESC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ## Accepting
@@ -171,52 +173,59 @@ Test Cases    | [ESC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#e
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC5.1.1_AcceptRequest
+Title         | AcceptRequest
 Primary Actor | Driver
-Goal          | Accept a request
+Goal          | As a driver, accept a request
 Trigger       | The driver clicks the accept request button.
 Precondition  | The driver would like to accept the request and agrees to the terms (ie. fare, distance, etc.)
 Postcondition | On success, the driver can see that they have accepted the request and a notification is sent to the rider: [UC1.3.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010301).
-Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider cancels request</li></ul>
+Basic Flow    | <ol><li>The driver browses for open ride requests</li><li>The system displays open requests based on the driver's search</li><li>The driver sees a request they agree with and choose to accept it</li></ol>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider cancels request</li><li>There are no open requests</li></ul>
+Related Artifacts | UC 4.1, UC 4.2
 Test Cases    | [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 5.2
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC5.2.1_ViewAccepted
+Title         | ViewAccepted
 Primary Actor | Driver
 Goal          | View list of accepted requests with descriptions and locations
 Trigger       | The driver presses view accepted requests button
 Precondition  | The driver wishes to view one (or all) of their accepted requests
 Postcondition | On success, the driver is provided a list of their accepted requests, with their details, as per [UC2.1.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-020101)
-Exceptions    |<ul><li>Rider cancels request</li></ul>
+Basic Flow    | <ol><li>Diver chooses to view their accepted requests</li><li>System provides them with a clickable list of their accepted requests</li></ol>
+Exceptions    |<ul><li>Rider cancels request</li><li>No accepted requests</li></ul>
 Test Cases    | [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller), [RL11](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 5.3
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC5.3.1_ViewRiderAcceptance
+Title         | ViewRiderAcceptance
 Primary Actor | Driver
-Goal          | See if rider accepted driver's offer
+Goal          | See if a rider accepted the driver's offer
 Trigger       | The rider accepted the driver
 Precondition  | The driver accepted a request
-Postcondition | On success, the driver must now fulfill their commitment to the rider
+Postcondition | On success, the driver gets a notification and must now fulfill their commitment
+Basic Flow    | <ol><li>The driver accepts a request</li><li>The rider is notified that their request has been accepted</li><li>The rider approves of the driver</li><li>The driver receives a notification saying they've been accepted by the rider</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider rejects the driver</li><li>Rider cancels request</li></ul>
+Related Artifacts | UC 5.1, UC 5.4, UC 1.7, UC 1.3
 Test Cases    | [RLC12](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 5.4
 
 Item          | Description
 :-----------: | :----------------
-Title         | UC1.5.1_NotifyDriverAccepted
+Title         | NotifyDriverAccepted
 Primary Actor | Driver
 Goal          | Notify driver if ride offer was accepted
-Trigger       | The rider accepted the driver's offer as per [UC1.8.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010801)
+Trigger       | The rider accepted the driver's offer as per [UC 1.8](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010801)
 Precondition  | The driver accepted a request and the rider agrees to their offer
 Postcondition | On success, the driver may see a message that indicates they have been selected
+Basic Flow    | <ol><li>The driver accepts a request</li><li>The rider accepts their offer</li><li>System provides the driver with a notification saying they've been selected</li></ol>
 Exceptions    | <ul><li>Application lost connection to server</li><li>Driver was not selected</li></ul>
+Related Artifacts | UC 5.1, UC 5.3, UC1.3, UC 1.7 
 Test Cases    | [RLC13](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## Offline Behaviour
