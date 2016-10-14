@@ -1,6 +1,6 @@
 ## Requests
 
-### UC 01.01.01
+### UC 1.0.1
 
 Item          | Description
 :-----------: | :----------------
@@ -15,7 +15,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.01.01 UC 01.06.01 UC 10.01.01
 Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC6](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 01.02.01
+### UC 1.0.2
 
 Item          | Description
 :-----------: | :----------------
@@ -30,7 +30,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.02.01 UC 02.01.01
 Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 01.03.01
+### UC 1.0.3
 
 Item          | Description
 :-----------: | :----------------
@@ -45,7 +45,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Related Artifacts | UC 01.03.01 UC 05.01.01
 Test Cases    | [RLC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 01.04.01
+### UC 1.0.4
 
 Item          | Description
 :-----------: | :----------------
@@ -60,7 +60,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.02.01 UC 01.04.01
 Test Cases    | [RLC4](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 01.05.01
+### UC 1.0.5
 
 Item          | Description
 :-----------: | :----------------
@@ -75,7 +75,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.05.01 UC 01.02.01 UC 03.01.01 UC 03.03.01
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
-### UC 01.06.01
+### UC 1.0.6
 
 Item          | Description
 :-----------: | :----------------
@@ -90,7 +90,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 01.02.01 UC 01.07.01
 Test Cases    | [RLC7](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
-### UC 01.07.01
+### UC 1.0.7
 
 Item          | Description
 :-----------: | :----------------
@@ -107,7 +107,7 @@ Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#r
 
 ## User Profile
 
-### UC 02.01.01
+### UC 2.0.1
 
 Item          | Description
 :-----------: | :----------------
@@ -122,7 +122,7 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Artifacts | UC 03.01.01
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
-### UC 02.02.01
+### UC 2.0.2
 
 Item          | Description
 :-----------: | :----------------
