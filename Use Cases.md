@@ -12,7 +12,8 @@ Precondition  | The rider knows the pickup location and destination
 Postcondition | On success the rider sends a ride request
 Basic Flow    | <ol><li>Rider enters pickup location and destination</li><li>System suggest user the estimate fair</li><li>Rider may accept the price or specify another price</li><li>Rider sends out the request</li><li>System sends request to drivers</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to send request</li></ul>
-Related Artifacts | UC 1.1, UC 1.6, UC 10.1
+Related Use Cases | UC 1.6, UC 10.1
+Related User Stories | US 01.01.01, US 01.06.01, US 10.01.01
 Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC6](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.2
@@ -27,7 +28,8 @@ Precondition  | The user has open requests and would like to see them
 Postcondition | On success, the user sees a list of their open requests
 Basic Flow    | <ol><li>User clicks the button</li><li>System loads open request</li><li>User sees current open request</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load request</li><li>Rider has no open requests</li></ul>
-Related Artifacts | UC 1.2, UC 2.1
+Related Use Cases | UC 2.1
+Related User Stories | US 01.02.01, US 02.01.01
 Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.3
@@ -42,7 +44,8 @@ Precondition  | The rider already requests a ride
 Postcondition | On success the rider may see a message that indicates the request has been accepted by the driver
 Basic Flow    | <ol><li>System prompts a dialog or notification bar indicates rider that the request has been accepted</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
-Related Artifacts | UC 1.3, UC 5.1
+Related Use Cases | UC 5.1
+Related User Stories | US 01.03.01, US 05.01.01
 Test Cases    | [RLC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.4
@@ -57,7 +60,8 @@ Precondition  | The rider already send a request and would like to cancel it
 Postcondition | On success the request will be cancel
 Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the request to cancel</li><li>Rider click the confirm request button</li><li>System cancels the ride request</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to cancel request</li></ul>
-Related Artifacts | UC 1.2, UC 1.4
+Related Use Cases | UC 1.2
+Related User Stories | US 01.02.01, US 01.04.01
 Test Cases    | [RLC4](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.5
@@ -72,7 +76,8 @@ Precondition  | The rider already request a drive and the request has been accep
 Postcondition | On success the rider may talk or send an email to the driver
 Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the corresponding request</li><li>System prompts rider whether he would like to email or call the driver</li><li>Rider clicks the email or call button</li><li>System would contacts the driver</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load driver profile</li></ul>
-Related Artifacts | UC 1.5, UC 1.2, UC 3.1, UC 3.3
+Related Use Cases | UC 1.2, UC 3.1, UC 3.3
+Related User Stories | US 01.02.01, US 01.05.01, US 03.01.01, US 03.03.01
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### UC 1.6
@@ -87,7 +92,8 @@ Precondition  | The rider arrives at the destination, and would like to complete
 Postcondition | On success the rider confirmed the request, and the driver gets the money
 Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the corresponding request</li><li>System prompts rider to complete the request</li><li>Rider confirms completion</li><li>System gives money to the driver</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirm request</li></ul>
-Related Artifacts | UC 1.2, UC 1.7
+Related Use Cases | UC 1.2, UC 1.7
+Related User Stories | US 01.02.01, US 01.06.01, US 01.07.01
 Test Cases    | [RLC7](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 1.7
@@ -102,7 +108,8 @@ Precondition  | The rider already sent a request, and there are more than one dr
 Postcondition | On success the rider accepts the request
 Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Rider clicks the corresponding request</li><li>Rider may see a list of accepted driver</li><li>Rider clicks one of them</li><li>System prompts rider to confirm</li><li>Rider confirms</li><li>System updates it to the server</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirms the request</li></ul>
-Related Artifacts | UC 1.2, UC 1.8
+Related Use Cases | UC 1.2
+Related User Stories | US 01.08.01
 Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## User Profile
@@ -119,7 +126,7 @@ Precondition  | The user would like to look at his profile
 Postcondition | On success the user may see his username and contact information
 Basic Flow    | <ol><li>User click the user profile button</li><li>System loads user profile from local or the server and display it</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li></ul>
-Related Artifacts |
+Related User Stories | US 03.01.01
 Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### UC 2.2
@@ -134,7 +141,8 @@ Precondition  | The user would like to edit his contact information, and he alre
 Postcondition | On success the user's contact information should be changed
 Basic Flow    | <ol><li>User edits the profile</li><li>User clicks the save button</li><li>Systems save changes and upload it the server</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li><li>System fails to save changed user profile</li></ul>
-Related Artifacts |
+Related Use Cases | UC 2.1
+Related User Stories | US 03.01.01, US 03.02.01
 Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ## Searching
@@ -151,6 +159,7 @@ Precondition  | The driver would like to browse and search for open requests by 
 Postcondition | On success the driver may see a list of matching requests
 Basic Flow    | <ol><li>Driver searches for available requests near their location</li><li>System displays open requests based on the given location</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests in their area</li></ul>
+Related User Stories | US 04.01.01
 Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ### UC 4.2
@@ -165,6 +174,7 @@ Precondition  | The driver would like browse and search for open requests by key
 Postcondition | On success the driver may see a list of matching requests
 Basic Flow    | <ol><li>Driver chooses to search for open requests by keyword</li><li>System prompts them to input their keyword(s)</li><li>System displays available requests with the specified keyword</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests with the matching keyword(s)</li></ul>
+Related USer Stories | US 04.02.01
 Test Cases    | [ESC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
 
 ## Accepting
@@ -181,7 +191,8 @@ Precondition  | The driver would like to accept the request and agrees to the te
 Postcondition | On success, the driver can see that they have accepted the request and a notification is sent to the rider: [UC 1.3](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-010301).
 Basic Flow    | <ol><li>The driver browses for open ride requests</li><li>The system displays open requests based on the driver's search</li><li>The driver sees a request they agree with and choose to accept it</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider cancels request</li><li>There are no open requests</li></ul>
-Related Artifacts | UC 4.1, UC 4.2
+Related Use Cases | UC 4.1, UC 4.2
+Related User Stories | US 4.01.01, US 04.02.01, US 05.01.01
 Test Cases    | [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 5.2
@@ -196,6 +207,7 @@ Precondition  | The driver wishes to view one (or all) of their accepted request
 Postcondition | On success, the driver is provided a list of their accepted requests, with their details, as per [UC2.1.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-020101)
 Basic Flow    | <ol><li>Diver chooses to view their accepted requests</li><li>System provides them with a clickable list of their accepted requests</li></ol>
 Exceptions    |<ul><li>Rider cancels request</li><li>No accepted requests</li></ul>
+Related User Stories | US 05.02.01
 Test Cases    | [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller), [RL11](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 5.3
@@ -210,7 +222,8 @@ Precondition  | The driver accepted a request
 Postcondition | On success, the driver gets a notification and must now fulfill their commitment
 Basic Flow    | <ol><li>The driver accepts a request</li><li>The rider is notified that their request has been accepted</li><li>The rider approves of the driver</li><li>The driver receives a notification saying they've been accepted by the rider</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider rejects the driver</li><li>Rider cancels request</li></ul>
-Related Artifacts | UC 5.1, UC 5.4, UC 1.7, UC 1.3
+Related Use Cases | UC 5.1, UC 5.4, UC 1.7, UC 1.3
+Related User Stories | US 01.03.01, US 01.08.01, US 05.01.01, US 05.03.01
 Test Cases    | [RLC12](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 5.4
@@ -225,7 +238,8 @@ Precondition  | The driver accepted a request and the rider agrees to their offe
 Postcondition | On success, the driver may see a message that indicates they have been selected
 Basic Flow    | <ol><li>The driver accepts a request</li><li>The rider accepts their offer</li><li>System provides the driver with a notification saying they've been selected</li></ol>
 Exceptions    | <ul><li>Application lost connection to server</li><li>Driver was not selected</li><li>RIder cancels request</li></ul>
-Related Artifacts | UC 5.1, UC 5.3, UC1.3, UC 1.7
+Related Use Cases | UC 5.1, UC 5.3, UC1.3, UC 1.7
+Related User Stories | US 01.03.01, US 01.08.01, US 05.01.01, US 05.03.01
 Test Cases    | [RLC13](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ## Offline Behaviour
@@ -242,7 +256,8 @@ Precondition  | The driver is offline and wishes to view their accepted request(
 Postcondition | On success, the driver can view a request they have accepted (while previously online) as per [UC2.1.1](https://github.com/CMPUT301F16T18/Unter/wiki/Use-Cases#us-020101)
 Basic Flow    | <ol><li>The driver has previously accepted requests while online</li><li>The driver chooses to view their accepted requests and is now offline</li><li>The system displays the list of previously accepted requests</li></ol>
 Exceptions    | <ul><li>The driver has no previously accepted requests</li></ul>
-Related Artifacts | UC 5.2
+Related Use Cases | UC 5.2
+Related User Stories | US 05.02.01, US 08.01.01
 Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
 
 ### UC 8.2
@@ -257,7 +272,8 @@ Precondition  | The rider is offline and wishes to view their requests made whil
 Postcondition | On success, the offline rider should see the requests they made while online
 Basic Flow    | <ol><li>The rider has previously made requests while offline</li><li>The rider is now offline and wishes to view their requests</li><li>The system provides them with a list of their requests</li></ol>
 Exceptions    | <ul><li>The rider has no previously made requests</li></ul>
-Related Artifacts | UC 1.2
+Related Use Cases | UC 1.2
+Related User Stories | US 01.02.01, US 08.02.01
 Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
 
 ### UC 8.3
@@ -272,7 +288,8 @@ Precondition  | While offline, the rider generates and sends a request
 Postcondition | On success, the generated request should send automatically upon reconnecting
 Basic Flow    | <ol><li>The rider is offline and wishes to request a ride</li><li>The system caches the request and upon reconnecting, forwards it</li></ol>
 Exceptions    | <ul><li>The system fails to send the request</li></ul>
-Related Artifacts | UC 1.1
+Related Use Cases | UC 1.1
+Related User Stories | US 01.01.01, US 01.06.01, US 08.03.01, US 10.01.01
 Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
 
 ### UC 8.4
@@ -287,7 +304,8 @@ Precondition  | The driver is offline and accepts a ride request
 Postcondition | On success, the acceptance will be sent automatically upon reconnecting
 Basic Flow    | <ol><li>The driver is offline and views available requests</li><li>The driver chooses to accept one of the requests</li><li>Upon reconnecting to the server, the system forwards the accept</li></ol>
 Exceptions    | <ul><li>Rider cancels request before the driver reconnects</li></ul>
-Related Artifacts | UC 5.1
+Related Use Cases | UC 5.1
+Related User Stories | US 04.01.01, US 04.02.01, US 05.01.01, US 08.04.01
 Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
 
 ## Location
@@ -304,6 +322,8 @@ Precondition  | The rider generates a request
 Postcondition | On success, the rider should be able to specify their desired start/end and should be able to review the locations before sending request
 Basic Flow    | <ol><li>The rider generates a new request</li><li>System prompts rider to input start/end locations</li></ol>
 Exceptions    | <ul><li>Application disconnected from server</li><li>Invalid location</li><li>Error with map API</li></ul>
+Related Use Cases | UC 1.1
+Related User Stories | US 01.01.01, US 01.06.01, US 10.01.01
 Test Cases    | [RLC14](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
 
 ### UC 10.2
@@ -318,5 +338,6 @@ Precondition  | The driver searches for ride requests and selects one
 Postcondition | On success, the driver should see, on a map, the start and end locations of the request
 Basic Flow    | <ol><li>The driver selects a request from their search results</li><li>The system displays the request along with the start/end destinations</li></ol>
 Exceptions    | <ul><li>Application disconnected from server</li><li>Error with map API</li></ul>
-Related Artifacts | UC 4.1, UC 4.2
+Related Use Cases | UC 4.1, UC 4.2
+Related User Stories | US 04.01.01, US 04.02.1, US 10.02.01
 Test Cases    | [RLC15](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
