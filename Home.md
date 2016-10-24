@@ -5,6 +5,8 @@ Welcome to the Unter wiki!
     - [Test Cases](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases)
 * [User Interface and Storyboard](https://github.com/CMPUT301F16T18/Unter/wiki/UI-Mockup-and-Storyboard)
 
+* [UML Class Diagram](https://github.com/CMPUT301F16T18/Unter/wiki/UML-Class-Diagram)
+
 * [Release Planning](https://github.com/CMPUT301F16T18/Unter/wiki/Realease-Planning)
 
 * [Glossary](https://github.com/CMPUT301F16T18/Unter/wiki/Glossary)
