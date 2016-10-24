@@ -6,4 +6,5 @@
 * [UML Class Diagram](https://github.com/CMPUT301F16T18/Unter/wiki/UML-Class-Diagram)
 * [Release Planning](https://github.com/CMPUT301F16T18/Unter/wiki/Realease-Planning)
 * [Glossary](https://github.com/CMPUT301F16T18/Unter/wiki/Glossary)
+* [Meeting Note](https://github.com/CMPUT301F16T18/Unter/wiki/Meeting-Note)
 * [Contribution Code](https://github.com/CMPUT301F16T18/Unter/wiki/Contribution-Code)
