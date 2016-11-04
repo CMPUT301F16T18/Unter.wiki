@@ -20,3 +20,29 @@
   
 * Zhenzhe
  - whatever
+
+## Oct 27, 2016
+
+* Yuzhu, Xutong
+	- Done: UML, Sequence diagram
+	- todo: 
+
+* Michael
+	- Done: ESC,
+	- todo: 
+
+* Stephen
+ 	- Done: fix use cases, peer programming with michael
+
+ 	
+## Nov 3, 2016
+* Nemo, Aaron, Zhenzhe
+   - Activity, push it later
+   - Todo: more UI
+ 
+* Michael
+	- Modeul, Request, Controller, Interact server
+   
+* Stephen
+	- Review code
+	- TODO: route, calculate fare
