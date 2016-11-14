@@ -32,7 +32,7 @@
   - Accessed on: Nov. 7, 2016
   - First used in: [BrowseRequestRouteActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/BrowseRequestRouteActivity.java)
 
-*                         http://stackoverflow.com/questions/2736389/how-to-pass-an-object-from-one-activity-to-another-on-android
+* http://stackoverflow.com/questions/2736389/how-to-pass-an-object-from-one-activity-to-another-on-android
   - Written by: Peter Mortensen
   - Accessed on: Nov. 3, 2016
   - First used in: [DriverBrowseRequestActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/DriverBrowseRequestActivity.java)
@@ -42,7 +42,7 @@
   - Accessed on: Nov. 5, 2016
   - First used in: [DriverSearchRequestActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/DriverSearchRequestActivity.java)
 
-*         http://stackoverflow.com/questions/8323778/how-to-set-on-click-listener-on-the-radio-button-in-android
+* http://stackoverflow.com/questions/8323778/how-to-set-on-click-listener-on-the-radio-button-in-android
   - Written by: Ricky
   - Accessed on: Oct. 31, 2016
   - First used in: [LoginActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/LoginActivity.java)
@@ -52,22 +52,22 @@
   - Accessed on: Oct. 31, 2016
   - First used in: [LoginActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/LoginActivity.java)
 
-*    http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android
+* http://stackoverflow.com/questions/14292398/how-to-pass-data-from-2nd-activity-to-1st-activity-when-pressed-back-android
   - Written by: ρяσѕρєя K
   - Accessed on: Oct. 31, 2016
   - First used in: [RiderMainActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/RiderMainActivity.java)
 
-*        http://stackoverflow.com/questions/4816683/how-to-make-a-phone-call-programatically
+* http://stackoverflow.com/questions/4816683/how-to-make-a-phone-call-programatically
   - Written by: Lior
   - Accessed on: Nov. 8, 2016
   - First used in: [RiderRequestDetailActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/RiderRequestDetailActivity.java)
 
-*         http://stackoverflow.com/questions/3935009/how-to-open-gmail-compose-when-a-button-is-clicked-in-android-app
+* http://stackoverflow.com/questions/3935009/how-to-open-gmail-compose-when-a-button-is-clicked-in-android-app
   - Written by: JeffCharter
   - Accessed on: Nov. 8, 2016
   - First used in: [RiderRequestDetailActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/RiderRequestDetailActivity.java)
 
-*    http://stackoverflow.com/questions/4053395/android-dialog-cancel-button
+* http://stackoverflow.com/questions/4053395/android-dialog-cancel-button
   - Written by: glr
   - Accessed on: Nov. 8, 2016
   - First used in: [RiderRequestDetailActivity](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/main/java/ca/ualberta/cs/unter/view/RiderRequestDetailActivity.java)
@@ -77,7 +77,7 @@
   - Accessed on: Nov. 12, 2016
   - First used in: [RequestTest](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/androidTest/java/ca/ualberta/cs/unter/modeltest/RequestTest.java)
 
-*    http://stackoverflow.com/questions/7588584/android-asynctask-check-status
+* http://stackoverflow.com/questions/7588584/android-asynctask-check-status
   - Written by: DeeV
   - Accessed on: Nov. 12, 2016
   - First used in: [UserTest](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/androidTest/java/ca/ualberta/cs/unter/modeltest/UserTest.java)
