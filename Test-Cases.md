@@ -4,7 +4,11 @@
     - [User Model]()
     - [Request Model]()
 - Activity Test
-
+    - [RiderMainActivity]()
+    - [RiderBrowseRequestActivity]()
+    - [RiderRequestDetailActivity]()
+    - [DriverSearchRequestActivity]()
+    - [DriverMainActivity]()
 
 ### User Model Test
 [Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/androidTest/java/ca/ualberta/cs/unter/modeltest/UserTest.java)
@@ -57,6 +61,33 @@ Item          | Description
 Test Case ID  | RM7
 Test Case Name| [DriverAcceptRequest]()
 
+### Activity Test
+[Code](https://github.com/CMPUT301F16T18/Unter/tree/master/app/src/androidTest/java/ca/ualberta/cs/unter/activitytest)
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A1
+Test Case Name| [RiderMainActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A2
+Test Case Name| [RiderBrowseRequestActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A3
+Test Case Name| [RiderRequestDetailActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A4
+Test Case Name| [DriverSearchRequestActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A5
+Test Case Name| [DriverMainActivity]()
 
 ## OUTDATED STUFF - For review only
 ### RequestListController
