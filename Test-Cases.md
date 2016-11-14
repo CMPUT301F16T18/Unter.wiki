@@ -1,9 +1,64 @@
 ## Table of Contents
 
-- [RequestListController](#requestlistcontroller)
-- [ElasticSearchController](#elasticsearchcontroller)
-- [FileSystemController](#filesystemcontroller)
+- Model Test
+    - [User Model]()
+    - [Request Model]()
+- Activity Test
 
+
+### User Model Test
+[Code]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | UM1
+Test Case Name| [CreateUser]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | UM2
+Test Case Name| [GetUserProfile]()
+
+### Request Model Test
+[Code]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RM1
+Test Case Name| [UpdateRequest]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RM2
+Test Case Name| [GetCurrentRequest]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RM3
+Test Case Name| [CancelRequest]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RM4
+Test Case Name| [EstimatedFare]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RM5
+Test Case Name| [RiderConfirmRequestComplete]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RM6
+Test Case Name| [RiderConfirmDriver]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | RM7
+Test Case Name| [DriverAcceptRequest]()
+
+
+## OUTDATED STUFF - For review only
 ### RequestListController
 [Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/RequestListControllerTest.java)
 
