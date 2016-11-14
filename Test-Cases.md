@@ -3,11 +3,20 @@
 - Model Test
     - [User Model]()
     - [Request Model]()
-- Activity Test
 
+- Activity Test
+    - [RiderMainActivity]()
+    - [RiderBrowseRequestActivity]()
+    - [RiderRequestDetailActivity]()
+    - [DriverSearchRequestActivity]()
+    - [DriverMainActivity]()
+    - [DriverBrowseRequestActivity]()
+
+- Utility Test
+    - [FileIOUtil]()
 
 ### User Model Test
-[Code]()
+[Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/androidTest/java/ca/ualberta/cs/unter/modeltest/UserTest.java)
 
 Item          | Description
 :-----------: | :----------------
@@ -20,7 +29,7 @@ Test Case ID  | UM2
 Test Case Name| [GetUserProfile]()
 
 ### Request Model Test
-[Code]()
+[Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/androidTest/java/ca/ualberta/cs/unter/modeltest/RequestTest.java)
 
 Item          | Description
 :-----------: | :----------------
@@ -57,6 +66,47 @@ Item          | Description
 Test Case ID  | RM7
 Test Case Name| [DriverAcceptRequest]()
 
+### Activity Test
+[Code](https://github.com/CMPUT301F16T18/Unter/tree/master/app/src/androidTest/java/ca/ualberta/cs/unter/activitytest)
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A1
+Test Case Name| [RiderMainActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A2
+Test Case Name| [RiderBrowseRequestActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A3
+Test Case Name| [RiderRequestDetailActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A4
+Test Case Name| [DriverSearchRequestActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A5
+Test Case Name| [DriverMainActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A6
+Test Case Name| [DriverBrowseRequestActivity]()
+
+
+### Utility Test
+[Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/test/java/ca/ualberta/cs/unter/ControllerTest/FileIOTest.java)
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | U1
+Test Case Name| [FileIOTest]()
 
 ## OUTDATED STUFF - For review only
 ### RequestListController
