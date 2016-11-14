@@ -8,4 +8,5 @@
 * [Glossary](https://github.com/CMPUT301F16T18/Unter/wiki/Glossary)
 * [Acknowledgments](https://github.com/CMPUT301F16T18/Unter/wiki/Acknowledgments)
 * [Meeting Note](https://github.com/CMPUT301F16T18/Unter/wiki/Meeting-Note)
+* [Installation](https://github.com/CMPUT301F16T18/Unter/wiki/Installation)
 * [Contribution Code](https://github.com/CMPUT301F16T18/Unter/wiki/Contribution-Code)

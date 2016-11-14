@@ -16,4 +16,10 @@ Welcome to the Unter wiki!
     - [Competitive Products](https://github.com/CMPUT301F16T18/Unter/wiki/Competitive-Products)
     - [Elastic Search Java API](https://www.elastic.co/guide/en/elasticsearch/client/java-api/current/index.html)
 
+* [Acknowledgments](https://github.com/CMPUT301F16T18/Unter/wiki/Acknowledgments)
+
+* [Meeting Note](https://github.com/CMPUT301F16T18/Unter/wiki/Meeting-Note)
+
+* [Installation](https://github.com/CMPUT301F16T18/Unter/wiki/Installation)
+
 * [Contribution Code](https://github.com/CMPUT301F16T18/Unter/wiki/Contribution-Code)

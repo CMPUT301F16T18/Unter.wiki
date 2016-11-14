@@ -14,7 +14,7 @@ Basic Flow    | <ol><li>Rider enters pickup location and destination</li><li>Sys
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to send request</li></ul>
 Related Use Cases | UC 1.6, UC 10.1
 Related User Stories | US 01.01.01, US 01.06.01, US 10.01.01
-Test Cases    | [RLC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC6](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RM1]() [RM4]() [A1]()
 
 ### UC 1.2
 
@@ -30,7 +30,7 @@ Basic Flow    | <ol><li>User clicks the button</li><li>System loads open request
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load request</li><li>Rider has no open requests</li></ul>
 Related Use Cases | UC 2.1
 Related User Stories | US 01.02.01, US 02.01.01
-Test Cases    | [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RM2]() [A2]()
 
 ### UC 1.3
 
@@ -46,7 +46,7 @@ Basic Flow    | <ol><li>System prompts a dialog or notification bar indicates ri
 Exceptions    | <ul><li>Application lost connection to the server</li></ul>
 Related Use Cases | UC 5.1
 Related User Stories | US 01.03.01, US 05.01.01
-Test Cases    | [RLC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [A1]()
 
 ### UC 1.4
 
@@ -62,7 +62,7 @@ Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Ri
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to cancel request</li></ul>
 Related Use Cases | UC 1.2
 Related User Stories | US 01.02.01, US 01.04.01
-Test Cases    | [RLC4](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RM3]() [RM1]()
 
 ### UC 1.5
 
@@ -78,7 +78,7 @@ Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Ri
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load driver profile</li></ul>
 Related Use Cases | UC 1.2, UC 3.1, UC 3.3
 Related User Stories | US 01.02.01, US 01.05.01, US 03.01.01, US 03.03.01
-Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
+Test Cases    | [RM1]() [UM2]() [A3]()
 
 ### UC 1.6
 
@@ -94,7 +94,7 @@ Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Ri
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirm request</li></ul>
 Related Use Cases | UC 1.2, UC 1.7
 Related User Stories | US 01.02.01, US 01.06.01, US 01.07.01
-Test Cases    | [RLC7](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RM1]() [RM5]()
 
 ### UC 1.7
 
@@ -110,7 +110,7 @@ Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Ri
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to confirms the request</li></ul>
 Related Use Cases | UC 1.2
 Related User Stories | US 01.08.01
-Test Cases    | [RLC8](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller) [RLC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RM6]() [RM1]()
 
 ## User Profile
 
@@ -127,7 +127,7 @@ Postcondition | On success the user may see his username and contact information
 Basic Flow    | <ol><li>User click the user profile button</li><li>System loads user profile from local or the server and display it</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li></ul>
 Related User Stories | US 03.01.01
-Test Cases    | [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
+Test Cases    | [UM2]()
 
 ### UC 2.2
 
@@ -143,7 +143,7 @@ Basic Flow    | <ol><li>User edits the profile</li><li>User clicks the save butt
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li><li>System fails to save changed user profile</li></ul>
 Related Use Cases | UC 2.1
 Related User Stories | US 03.01.01, US 03.02.01
-Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller) [ESC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
+Test Cases    | [UM1]() [UM2]()
 
 ## Searching
 
@@ -160,7 +160,7 @@ Postcondition | On success the driver may see a list of matching requests
 Basic Flow    | <ol><li>Driver searches for available requests near their location</li><li>System displays open requests based on the given location</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests in their area</li></ul>
 Related User Stories | US 04.01.01
-Test Cases    | [ESC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
+Test Cases    | [A4]() [RM1]()
 
 ### UC 4.2
 
@@ -175,7 +175,7 @@ Postcondition | On success the driver may see a list of matching requests
 Basic Flow    | <ol><li>Driver chooses to search for open requests by keyword</li><li>System prompts them to input their keyword(s)</li><li>System displays available requests with the specified keyword</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests with the matching keyword(s)</li></ul>
 Related USer Stories | US 04.02.01
-Test Cases    | [ESC3](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#elasticsearchcontroller)
+Test Cases    | [A4]() [RM1]()
 
 ## Accepting
 
@@ -193,7 +193,7 @@ Basic Flow    | <ol><li>The driver browses for open ride requests</li><li>The sy
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider cancels request</li><li>There are no open requests</li></ul>
 Related Use Cases | UC 4.1, UC 4.2
 Related User Stories | US 4.01.01, US 04.02.01, US 05.01.01
-Test Cases    | [RLC10](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RM7]() [RM1]()
 
 ### UC 5.2
 
@@ -208,7 +208,7 @@ Postcondition | On success, the driver is provided a list of their accepted requ
 Basic Flow    | <ol><li>Diver chooses to view their accepted requests</li><li>System provides them with a clickable list of their accepted requests</li></ol>
 Exceptions    |<ul><li>Rider cancels request</li><li>No accepted requests</li></ul>
 Related User Stories | US 05.02.01
-Test Cases    | [RLC9](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller), [RL11](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RM1]()
 
 ### UC 5.3
 
@@ -224,7 +224,7 @@ Basic Flow    | <ol><li>The driver accepts a request</li><li>The rider is notifi
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider rejects the driver</li><li>Rider cancels request</li></ul>
 Related Use Cases | UC 5.1, UC 5.4, UC 1.7, UC 1.3
 Related User Stories | US 01.03.01, US 01.08.01, US 05.01.01, US 05.03.01
-Test Cases    | [RLC12](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [RM1]()
 
 ### UC 5.4
 
@@ -240,7 +240,7 @@ Basic Flow    | <ol><li>The driver accepts a request</li><li>The rider accepts t
 Exceptions    | <ul><li>Application lost connection to server</li><li>Driver was not selected</li><li>RIder cancels request</li></ul>
 Related Use Cases | UC 5.1, UC 5.3, UC1.3, UC 1.7
 Related User Stories | US 01.03.01, US 01.08.01, US 05.01.01, US 05.03.01
-Test Cases    | [RLC13](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [A5]()
 
 ## Offline Behaviour
 
@@ -258,7 +258,7 @@ Basic Flow    | <ol><li>The driver has previously accepted requests while online
 Exceptions    | <ul><li>The driver has no previously accepted requests</li></ul>
 Related Use Cases | UC 5.2
 Related User Stories | US 05.02.01, US 08.01.01
-Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
+Test Cases    | [U1]() [A6]()
 
 ### UC 8.2
 
@@ -274,7 +274,7 @@ Basic Flow    | <ol><li>The rider has previously made requests while offline</li
 Exceptions    | <ul><li>The rider has no previously made requests</li></ul>
 Related Use Cases | UC 1.2
 Related User Stories | US 01.02.01, US 08.02.01
-Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
+Test Cases    | [U1]() [A2]()
 
 ### UC 8.3
 
@@ -290,7 +290,7 @@ Basic Flow    | <ol><li>The rider is offline and wishes to request a ride</li><l
 Exceptions    | <ul><li>The system fails to send the request</li></ul>
 Related Use Cases | UC 1.1
 Related User Stories | US 01.01.01, US 01.06.01, US 08.03.01, US 10.01.01
-Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
+Test Cases    | [U1]()
 
 ### UC 8.4
 
@@ -306,8 +306,7 @@ Basic Flow    | <ol><li>The driver is offline and views available requests</li><
 Exceptions    | <ul><li>Rider cancels request before the driver reconnects</li></ul>
 Related Use Cases | UC 5.1
 Related User Stories | US 04.01.01, US 04.02.01, US 05.01.01, US 08.04.01
-Test Cases    | [FSC1](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#filesystemcontroller) [FSC2](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#rfilesystemcontroller)
-
+Test Cases    | [U1]()
 ## Location
 
 ### UC 10.1
@@ -324,7 +323,7 @@ Basic Flow    | <ol><li>The rider generates a new request</li><li>System prompts
 Exceptions    | <ul><li>Application disconnected from server</li><li>Invalid location</li><li>Error with map API</li></ul>
 Related Use Cases | UC 1.1
 Related User Stories | US 01.01.01, US 01.06.01, US 10.01.01
-Test Cases    | [RLC14](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [A1]()
 
 ### UC 10.2
 
@@ -340,4 +339,4 @@ Basic Flow    | <ol><li>The driver selects a request from their search results</
 Exceptions    | <ul><li>Application disconnected from server</li><li>Error with map API</li></ul>
 Related Use Cases | UC 4.1, UC 4.2
 Related User Stories | US 04.01.01, US 04.02.1, US 10.02.01
-Test Cases    | [RLC15](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases#requestlistcontroller)
+Test Cases    | [A1]()
