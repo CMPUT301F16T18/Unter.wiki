@@ -7,7 +7,7 @@
 
 
 ### User Model Test
-[Code]()
+[Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/androidTest/java/ca/ualberta/cs/unter/modeltest/UserTest.java)
 
 Item          | Description
 :-----------: | :----------------
@@ -20,7 +20,7 @@ Test Case ID  | UM2
 Test Case Name| [GetUserProfile]()
 
 ### Request Model Test
-[Code]()
+[Code](https://github.com/CMPUT301F16T18/Unter/blob/master/app/src/androidTest/java/ca/ualberta/cs/unter/modeltest/RequestTest.java)
 
 Item          | Description
 :-----------: | :----------------
