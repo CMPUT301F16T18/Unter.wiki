@@ -37,33 +37,22 @@ curl -XPUT http://cmput301.softwareprocess.es:8080/unter/_mapping/request -d '
 ```
 
 ```
-curl -XPUT http://cmput301.softwareprocess.es:8080/unter/_mapping/request -d '
+curl -XPUT http://cmput301.softwareprocess.es:8080/unter/_mapping/user -d '
 {
-    "request" : {
-        "properties" : {
-            "route" : {
-                "type" : "nested",
-                "properties": {
-                	"origin": {"type": "geo_point"},
-                	"destination": {"type": "geo_point"}
-                }
-            },
-            "isCompleted": {
-                "type": "boolean"
-            },
-            "riderUserName": {
-                "type": "string",
-                "index": "not_analyzed"
-            },
-            "driverUserName": {
-                "type": "string",
-                "index": "not_analyzed"
-            },
-            "requestDescription": {
-                "type": "string"
+      "user": {
+          "properties": {
+              "emailAddress": {
+                  "type": "string",
+                  "index": "not_analyzed"
+              },
+              "userName": {
+                  "type": "string",
+                  "index": "not_analyzed"
+              },
+              "mobileNumber": {
+                  "type": "string"
             }
         }
     }
 }'
-
 ```
