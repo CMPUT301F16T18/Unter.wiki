@@ -4,6 +4,7 @@ The layout of the main user interface and major dialogs, with comments describin
 ## Storyboard for Rider
 * [Rider Revision 1](https://raw.githubusercontent.com/wiki/CMPUT301F16T18/Unter/storyboard_rider.png)
 * [Rider Revision 2](https://raw.githubusercontent.com/wiki/CMPUT301F16T18/Unter/storyboard_rider2.png)
+* [Rider Revision 3](https://raw.githubusercontent.com/wiki/CMPUT301F16T18/Unter/storyboard_rider3.png)
 
 ## Storyboard for Driver
 * [Driver Revision 1](https://raw.githubusercontent.com/wiki/CMPUT301F16T18/Unter/storyboard_driver.png)
