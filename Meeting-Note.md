@@ -46,3 +46,22 @@
 * Stephen
 	- Review code
 	- TODO: route, calculate fare
+
+## NOV 17, 2016
+* Nemo, Aaron, Zhenzhe
+   - Reading week:
+   		* Done all lot, UI, unittest, code
+   	- This week:
+   	 	* New requirement, prive filter widget
+* Michael
+    - Reading week:
+    	* All lot of stuffs
+    - This week:
+    		* New Reuqirement 		
+
+* Stephen
+* 	- Readweek:
+      * Codeing, map stuff, unittes
+    - THis week;
+    	* offline behaviour, make map better, drop marker
+    	* Geocodeing stuff
