@@ -9,6 +9,8 @@
   - License: Apache-2.0
 * [Android Asynchronous Http Client](https://github.com/loopj/android-async-http) -- A Callback-Based Http Client Library for Android
   - License: Apache-2.0
+* [merline](https://github.com/novoda/merlin) -- Observes network connection status & gives callbacks
+
 * CMPUT 301 Lab resources/demos
 
 ### Unit Testing
