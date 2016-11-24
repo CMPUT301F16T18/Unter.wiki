@@ -3,14 +3,19 @@
 ### Android Application
 * [OSMBonusPack](https://github.com/MKergall/osmbonuspack) -- An OpenStreetMap library on Android
   - License: LGPL-3.0
+  - Author: MKergall
 * [GSON](https://github.com/google/gson) -- A Java library that convert objects into JSON string
   - License: Apache-2.0
+  - Author: Google
 * [Jest Droid](https://github.com/searchbox-io/Jest) -- A Java HTTP Rest client for ElasticSearch
   - License: Apache-2.0
+  - Author: Searchly
 * [Android Asynchronous Http Client](https://github.com/loopj/android-async-http) -- A Callback-Based Http Client Library for Android
   - License: Apache-2.0
+  - Author: James Smith
 * [merline](https://github.com/novoda/merlin) -- Observes network connection status & gives callbacks
-
+  - License: Apache-2.0
+  - Authod: Novoda Ltd
 * CMPUT 301 Lab resources/demos
 
 ### Unit Testing
