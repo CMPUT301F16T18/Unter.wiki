@@ -64,4 +64,23 @@
       * Codeing, map stuff, unittes
     - THis week;
     	* offline behaviour, make map better, drop marker
-    	* Geocodeing stuff
+    	* Geocodeing stuff  
+ 
+## Nov 24, 2016
+* Nemo, Aaron, Zhenzhe
+	- Done
+		* Car detail activity, filter, fix button, beautify UI
+	- Todo
+		* fix the bug(phone email), video demo
+
+* Michael
+	- Done
+		* offline behaviour, etc
+	- Todo
+	   * beautify UI
+
+* Stephen
+	- Done
+		* drageable marker, user cases
+	- Todo
+		* draggable stuff, maps stuff
