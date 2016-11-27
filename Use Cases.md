@@ -126,7 +126,7 @@ Basic Flow    | <ol><li></li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider has no confirmed requests</li><li>The driver did not upload a vehicle description</li></ul>
 Related Use Cases | UC 1.6, UC 2.3, UC 5.1
 Related User Stories | US 01.02.01, US 01.06.01, US 01.07.01, US 01.09.01, US 4.01.01, US 04.02.01, US 05.01.01
-Test Cases    |
+Test Cases    | [A2]()
 
 ## User Profile
 
@@ -175,7 +175,7 @@ Basic Flow    | <ol><li>User uploads vehicle data</li><li>User clicks the save b
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li><li>System fails to save changed user profile</li></ul>
 Related Use Cases | UC 2.1, UC 2.2, UC 1.8
 Related User Stories | US 1.09.01, US 03.01.01, US 03.02.01
-Test Cases    |
+Test Cases    | [A7]()
 
 ## Searching
 
@@ -213,16 +213,16 @@ Test Cases    | [A4]() [RM1]()
 
 Item          | Description
 :-----------: | :----------------
-Title         | BrowseByPrice
+Title         | FilterByPrice
 Primary Actor | Driver
-Goal          | Browse and search for requests by price
-Trigger       | The driver clicks the search by price button
-Precondition  | The driver would like browse and search for open requests by a specified price range
+Goal          | Filter the request search result
+Trigger       | The driver clicks the filter button
+Precondition  | The driver would like browse and search for open requests by a specified price range, and already have search result
 Postcondition | On success the driver may see a list of matching requests
-Basic Flow    | <ol><li>Driver chooses to search for open requests by price</li><li>System prompts them to input their price range</li><li>System displays available requests within the specified range</li></ol>
-Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests within the specified price range</li></ul>
+Basic Flow    | <ol><li>Driver clicks the filter button and set price range</li><li>System prompts them to input their price range</li><li>System displays available requests within the specified range</li></ol>
+Exceptions    | <ul><li>No requests within the specified price range</li></ul>
 Related User Stories | US 04.03.01
-Test Cases    |
+Test Cases    | [A4]()
 
 ### UC 4.4
 
@@ -237,7 +237,7 @@ Postcondition | On success the driver may see a list of matching requests
 Basic Flow    | <ol><li>Driver chooses to search for open requests by address</li><li>System prompts them to input the address</li><li>System displays available requests matching the address</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests match the input address</li></ul>
 Related User Stories | US 04.04.01 US 04.05.01
-Test Cases    |
+Test Cases    | [A4]()
 
 ## Accepting
 
