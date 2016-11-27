@@ -78,7 +78,7 @@ Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Ri
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load driver profile</li></ul>
 Related Use Cases | UC 1.2, UC 3.1, UC 3.3
 Related User Stories | US 01.02.01, US 01.05.01, US 03.01.01, US 03.03.01
-Test Cases    | [RM1]() [UM2]() [A3]()
+Test Cases    | [RM1]() [UM2]() [A2]()
 
 ### UC 1.6
 
