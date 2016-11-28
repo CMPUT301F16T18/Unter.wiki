@@ -11,6 +11,7 @@
     - [DriverSearchRequestActivity]()
     - [DriverMainActivity]()
     - [DriverBrowseRequestActivity]()
+    - [DriverCarInfoActivity]()
 
 - Utility Test
     - [FileIOUtil]()
@@ -81,7 +82,7 @@ Test Case Name| [RiderBrowseRequestActivity]()
 
 Item          | Description
 :-----------: | :----------------
-Test Case ID  | A3
+Test Case ID  | A2
 Test Case Name| [RiderRequestDetailActivity]()
 
 Item          | Description
@@ -98,6 +99,11 @@ Item          | Description
 :-----------: | :----------------
 Test Case ID  | A6
 Test Case Name| [DriverBrowseRequestActivity]()
+
+Item          | Description
+:-----------: | :----------------
+Test Case ID  | A7
+Test Case Name| [DriverCarInfoActivity]()
 
 
 ### Utility Test

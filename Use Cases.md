@@ -78,7 +78,7 @@ Basic Flow    | <ol><li>Rider clicks the view current requests button</li><li>Ri
 Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load driver profile</li></ul>
 Related Use Cases | UC 1.2, UC 3.1, UC 3.3
 Related User Stories | US 01.02.01, US 01.05.01, US 03.01.01, US 03.03.01
-Test Cases    | [RM1]() [UM2]() [A3]()
+Test Cases    | [RM1]() [UM2]() [A2]()
 
 ### UC 1.6
 
@@ -111,6 +111,22 @@ Exceptions    | <ul><li>Application lost connection to the server</li><li>System
 Related Use Cases | UC 1.2
 Related User Stories | US 01.08.01
 Test Cases    | [RM6]() [RM1]()
+
+### UC 1.8
+
+Item          | Description
+:-----------: | :----------------
+Title         | RiderGetVehicleDescription
+Primary Actor | Rider
+Goal          | The rider is provided with the description of their driver's vehicle
+Trigger       | The rider chooses to display their driver's vehicle description
+Precondition  | A driver accepts the rider's request and the rider makes confirmation
+Postcondition | On success, the rider is provided with the details of the driver's vehicle
+Basic Flow    | <ol><li></li></ol>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>Rider has no confirmed requests</li><li>The driver did not upload a vehicle description</li></ul>
+Related Use Cases | UC 1.6, UC 2.3, UC 5.1
+Related User Stories | US 01.02.01, US 01.06.01, US 01.07.01, US 01.09.01, US 4.01.01, US 04.02.01, US 05.01.01
+Test Cases    | [A2]()
 
 ## User Profile
 
@@ -145,6 +161,22 @@ Related Use Cases | UC 2.1
 Related User Stories | US 03.01.01, US 03.02.01
 Test Cases    | [UM1]() [UM2]()
 
+### UC 2.3
+
+Item          | Description
+:-----------: | :----------------
+Title         | ProvideVehicleDetails
+Primary Actor | User
+Goal          | The use would like to add the details of their vehicle
+Trigger       | The user inputs their data and clicks the save button on the Vehicle Details page
+Precondition  | The user would like to upload their vehicle details and already has a profile
+Postcondition | On success the user's vehicle details should be changed
+Basic Flow    | <ol><li>User uploads vehicle data</li><li>User clicks the save button</li><li>Systems save changes and upload it the server</li></ol>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>System fails to load user profile</li><li>System fails to save changed user profile</li></ul>
+Related Use Cases | UC 2.1, UC 2.2, UC 1.8
+Related User Stories | US 1.09.01, US 03.01.01, US 03.02.01
+Test Cases    | [A7]()
+
 ## Searching
 
 ### UC 4.1
@@ -174,8 +206,38 @@ Precondition  | The driver would like browse and search for open requests by key
 Postcondition | On success the driver may see a list of matching requests
 Basic Flow    | <ol><li>Driver chooses to search for open requests by keyword</li><li>System prompts them to input their keyword(s)</li><li>System displays available requests with the specified keyword</li></ol>
 Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests with the matching keyword(s)</li></ul>
-Related USer Stories | US 04.02.01
+Related User Stories | US 04.02.01
 Test Cases    | [A4]() [RM1]()
+
+### UC 4.3
+
+Item          | Description
+:-----------: | :----------------
+Title         | FilterByPrice
+Primary Actor | Driver
+Goal          | Filter the request search result
+Trigger       | The driver clicks the filter button
+Precondition  | The driver would like browse and search for open requests by a specified price range, and already have search result
+Postcondition | On success the driver may see a list of matching requests
+Basic Flow    | <ol><li>Driver clicks the filter button and set price range</li><li>System prompts them to input their price range</li><li>System displays available requests within the specified range</li></ol>
+Exceptions    | <ul><li>No requests within the specified price range</li></ul>
+Related User Stories | US 04.03.01
+Test Cases    | [A4]()
+
+### UC 4.4
+
+Item          | Description
+:-----------: | :----------------
+Title         | BrowseByAddress
+Primary Actor | Driver
+Goal          | Browse and search for requests by a given address
+Trigger       | The driver clicks the search by address button
+Precondition  | The driver would like browse and search for open requests matching a specified address
+Postcondition | On success the driver may see a list of matching requests
+Basic Flow    | <ol><li>Driver chooses to search for open requests by address</li><li>System prompts them to input the address</li><li>System displays available requests matching the address</li></ol>
+Exceptions    | <ul><li>Application lost connection to the server</li><li>No requests match the input address</li></ul>
+Related User Stories | US 04.04.01 US 04.05.01
+Test Cases    | [A4]()
 
 ## Accepting
 
